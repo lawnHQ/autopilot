@@ -40,3 +40,5 @@ Preview: `python3 -m http.server` in this folder. Add `?sky=night`, `dawn`, `day
 ## Using it for another agent
 
 Copy the repo, rewrite `content/workflow.json` (keep the six stop ids), and point a script at that agent's records to write `content/data.json` in the same shape. The page draws itself from those files.
+
+Rollback drill.
