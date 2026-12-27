@@ -142,8 +142,6 @@ export function yard(canvas, { data, notes, skyName, still = false, onArrive = (
     flamingo: g => { mesh(cyl(.02, .02, .7, 5), dark, 0, .35, 0, g); const b = mesh(new T.SphereGeometry(.24, 8, 6), mat('#ff7aa8'), 0, .8, 0, g); b.scale.set(1.4, .9, .8); mesh(cyl(.04, .05, .5, 6), mat('#ff7aa8'), .3, 1.1, 0, g).rotation.z = -.2; mesh(new T.SphereGeometry(.09, 6, 5), mat('#ff7aa8'), .36, 1.36, 0, g); },
     flag: g => { mesh(cyl(.04, .05, 2.6, 6), cream, 0, 1.3, 0, g); mesh(box(1.1, .65, .04), lime, .58, 2.2, 0, g); },
     bench: g => { mesh(box(1.5, .1, .5), wood, 0, .5, 0, g); mesh(box(1.5, .45, .08), wood, 0, .85, -.22, g); [-.6, .6].forEach(x => mesh(box(.1, .5, .45), dark, x, .25, 0, g)); },
-    lights: () => { const cs = ['#ff5d4d', '#ACE71D', '#ffd24a', '#7fd3ff', '#c9a6ff']; const s = stops.write; for (let i = 0; i < 13; i++) { const x = -1.8 + i * .3, b = mesh(new T.SphereGeometry(.075, 6, 5), glow(cs[i % 5]).clone(), x, 1.9 - Math.sin(i / 12 * Math.PI * 3) ** 2 * .12, 1.55, s); b.castShadow = false; twinkle.push(b); }
-      const c = stops.check; for (let i = 0; i < 17; i++) { const b = mesh(new T.SphereGeometry(.07, 6, 5), glow(cs[i % 5]).clone(), -2.6 + i * .325, 1.88 - (i % 2) * .08, 1.5, c); b.castShadow = false; twinkle.push(b); } },
   };
   for (const d of notes.decor || []) { if (!DECOR[d.type] || (d.until && today > d.until) || (d.from && today < d.from)) continue; const [x, z] = d.at || [0, 0]; if (Math.abs(x) > 18 || z < -13 || z > 9) continue; const g = d.at ? place(x, z) : null; DECOR[d.type](g); if (g) decor.push(g); }
 
