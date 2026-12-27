@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This website tends itself | Lawn &amp; Land Marketing</title>
+<meta name="description" content="Watch Mercury, our AI agent, find topics, publish pages and fix problems on the Lawn &amp; Land website. Real work, updated through the day.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://lawnandlandmarketing.com/autopilot/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="This website tends itself">
+<meta property="og:description" content="Watch Mercury, our AI agent, run the Lawn &amp; Land website. Real work, updated through the day.">
+<meta property="og:url" content="https://lawnandlandmarketing.com/autopilot/">
+<meta property="og:image" content="https://lawnandlandmarketing.com/autopilot/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#191919">
+<script>/* the address works with and without the last slash */
+if(!/\/($|index\.html$)/.test(location.pathname)){document.write('<base href="'+location.pathname+'/">')}</script>
+<link rel="icon" href="assets/mark.webp">
+<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=e2ca1ea0">
+</head>
+<body>
+<header class="yard" id="yard">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="bar">
+    <a class="logo" href="https://lawnandlandmarketing.com/"><img src="assets/logo.webp" alt="Lawn &amp; Land Marketing" width="520" height="107"></a>
+    <p class="status" id="status" role="status"></p>
+  </div>
+  <div class="lead">
+    <h1 id="title">This website tends itself</h1>
+    <p id="intro"></p>
+  </div>
+  <p class="clock" id="clock" aria-hidden="true"></p>
+  <section class="stop" aria-label="How it works">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Stops on Mercury's route"></div>
+    <div class="card" id="card" role="tabpanel" aria-live="off"></div>
+    <div class="ctl"><button id="play" type="button">Pause the tour</button><button id="replay" type="button">Watch it grow again</button></div>
+  </section>
+</header>
+
+<main>
+  <section class="days" aria-labelledby="days-h">
+    <div class="blades-wrap" id="blades-wrap" tabindex="0" aria-label="One blade of grass per day. Scroll sideways to see older days."><div class="blades" id="blades"></div></div>
+    <div class="soil top">
+      <div class="in">
+        <h2 id="days-h" class="big"></h2>
+        <p class="hint">Each blade of grass is a day. Taller means Mercury got more done. A bloom means something new went live. Tap one.</p>
+        <div class="day" id="day" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soil growing" aria-labelledby="grow-h"><div class="in">
+    <h2 id="grow-h">Growing now</h2><p class="sub" id="grow-sub"></p><ol class="pots" id="pots"></ol></div></section>
+
+  <section class="soil seeds" aria-labelledby="seed-h"><div class="in">
+    <h2 id="seed-h">Coming up</h2>
+    <div class="two"><div><h3>On the calendar</h3><ol class="next" id="next"></ol></div><div><h3>Every day</h3><ol class="next" id="daily"></ol></div></div>
+    <h3 id="pk-h">Next in the seed box</h3><ul class="packets" id="packets"></ul></div></section>
+
+  <section class="dig" aria-labelledby="dig-h"><div class="soil dighead"><div class="in"><h2 id="dig-h">Dig down for the history</h2><p class="sub">The deeper you go, the older it gets.</p></div></div>
+    <div id="strata"></div><div class="soil deeper"><div class="in"><button id="deeper" type="button"></button></div></div></section>
+
+  <section class="soil rock" aria-labelledby="rock-h"><div class="in">
+    <h2 id="rock-h">What it's built on</h2><dl class="rules" id="rules"></dl></div></section>
+</main>
+<footer class="soil foot"><div class="in"><p id="kept"></p><p><a href="https://lawnandlandmarketing.com/">Lawn &amp; Land Marketing</a> grows landscaping and lawn care companies.</p></div></footer>
+<noscript><p style="padding:2rem">This page needs JavaScript to draw the yard.</p></noscript>
+<script type="module" src="assets/app.js?v=e2ca1ea0"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "name": "Website autopilot",
+  "agent": "Mercury",
+  "title": "This website tends itself",
+  "intro": "Mercury, our AI agent, does the work. Everything growing in this yard is something it really did.",
+  "stops": [
+    {
+      "id": "find",
+      "name": "Find",
+      "place": "The seed bed",
+      "what": "Mercury looks for questions landscaping owners really ask, where no good answer exists yet. Each stake is a topic waiting its turn."
+    },
+    {
+      "id": "write",
+      "name": "Write",
+      "place": "The potting shed",
+      "what": "One AI model writes the page and backs every claim with a source. Podcast interviews become pages here too."
+    },
+    {
+      "id": "check",
+      "name": "Check",
+      "place": "The greenhouse",
+      "what": "Different AI models check the facts, the photo and the writing. Weak drafts go back, often more than once. Each pot is an article in progress."
+    },
+    {
+      "id": "publish",
+      "name": "Publish",
+      "place": "The grove",
+      "what": "Whatever passes waits 24 hours so a person can stop it, then goes live. Every tree is an article. Every flowering bush is a podcast page."
+    },
+    {
+      "id": "watch",
+      "name": "Watch",
+      "place": "The weather station",
+      "what": "Every morning Mercury checks the site, the rankings and the competition, then improves pages that need it. Each flower out front is a page improvement."
+    },
+    {
+      "id": "fix",
+      "name": "Fix",
+      "place": "The workshop",
+      "what": "When something gets stuck, Mercury finds the cause and fixes it, even in its own tools. It only asks a person when it has to."
+    }
+  ],
+  "rules": [
+    {
+      "t": "A person can always say no",
+      "d": "New pages and page changes wait 24 hours before they go live."
+    },
+    {
+      "t": "The writer never grades its own work",
+      "d": "A different AI model checks every article. If one model is down, the next one steps in."
+    },
+    {
+      "t": "No made-up facts",
+      "d": "Claims need a source. If one can't be proven, it gets fixed or cut."
+    },
+    {
+      "t": "Changes have to earn their place",
+      "d": "Every improvement is due a check about four weeks later. If it hurt, the job is to undo it."
+    }
+  ]
+}
