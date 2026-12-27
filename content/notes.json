@@ -1,7 +1,7 @@
 {
   "note": {
     "at": "2026-12-26",
-    "text": "Four articles have passed every check and are next to go live. A fifth is waiting on a person's call."
+    "text": "Four articles are ready to publish, including a worksheet for pricing landscaping jobs. The article on Facebook and Instagram ads still needs a person to decide if it can go live."
   },
   "decor": [
     {
@@ -12,11 +12,12 @@
       ]
     },
     {
-      "type": "gnome",
+      "type": "feeder",
       "at": [
         -4.6,
         6.7
-      ]
+      ],
+      "until": "2027-02-28"
     },
     {
       "type": "bench",

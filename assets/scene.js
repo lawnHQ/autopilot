@@ -142,6 +142,18 @@ export function yard(canvas, { data, notes, skyName, still = false, onArrive = (
     flamingo: g => { mesh(cyl(.02, .02, .7, 5), dark, 0, .35, 0, g); const b = mesh(new T.SphereGeometry(.24, 8, 6), mat('#ff7aa8'), 0, .8, 0, g); b.scale.set(1.4, .9, .8); mesh(cyl(.04, .05, .5, 6), mat('#ff7aa8'), .3, 1.1, 0, g).rotation.z = -.2; mesh(new T.SphereGeometry(.09, 6, 5), mat('#ff7aa8'), .36, 1.36, 0, g); },
     flag: g => { mesh(cyl(.04, .05, 2.6, 6), cream, 0, 1.3, 0, g); mesh(box(1.1, .65, .04), lime, .58, 2.2, 0, g); },
     bench: g => { mesh(box(1.5, .1, .5), wood, 0, .5, 0, g); mesh(box(1.5, .45, .08), wood, 0, .85, -.22, g); [-.6, .6].forEach(x => mesh(box(.1, .5, .45), dark, x, .25, 0, g)); },
+    feeder: g => { // Cedar roof over a shallow tray of winter birdseed.
+      const cedar = mat('#a06438'), seed = mat('#e0be79');
+      mesh(box(.13, 1.24, .13), cedar, 0, .62, 0, g);
+      mesh(box(.8, .09, .65), cedar, 0, 1.25, 0, g);
+      [-1, 1].forEach(s => {
+        mesh(box(.055, .4, .055), wood, s * .27, 1.46, -.19, g);
+        mesh(box(.055, .4, .055), wood, s * .27, 1.46, .19, g);
+        mesh(box(.05, .1, .63), wood, s * .38, 1.32, 0, g);
+        mesh(box(.47, .08, .78), cedar, s * .2, 1.7, 0, g).rotation.z = -s * .49;
+      });
+      mesh(box(.66, .025, .48), seed, 0, 1.31, 0, g);
+    },
   };
   for (const d of notes.decor || []) { if (!DECOR[d.type] || (d.until && today > d.until) || (d.from && today < d.from)) continue; const [x, z] = d.at || [0, 0]; if (Math.abs(x) > 18 || z < -13 || z > 9) continue; const g = d.at ? place(x, z) : null; DECOR[d.type](g); if (g) decor.push(g); }
 
