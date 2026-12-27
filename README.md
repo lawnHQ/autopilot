@@ -22,7 +22,7 @@ The page is public to anyone with the link, but search engines are told to stay 
 
 - A script on Mercury's server writes `content/data.json` from its own records every hour. **Nobody edits that file by hand.**
 - Mercury looks at the page once a week on a phone and a desktop, refreshes the note, the decorations and any clumsy wording, and improves the graphics when it has a better idea.
-- Every design change passes `tools/check.mjs` (real browser, five sizes) before and after it goes live. A bad one is rolled back.
+- Every design change passes `tools/check.mjs` (real browser, six sizes) before and after it goes live. A bad one is rolled back.
 
 ## Files
 
@@ -38,7 +38,7 @@ The page is public to anyone with the link, but search engines are told to stay 
 | `assets/mercury.webp` | Mercury's picture (`tools/look.mjs --portrait` takes a new one) |
 | `assets/app.js`, `assets/style.css`, `index.html` | the rest of the page |
 | `assets/vendor/three-188.js` | three.js, trimmed (MIT) |
-| `tools/check.mjs` | the automatic check, five sizes |
+| `tools/check.mjs` | the automatic check, six sizes |
 | `tools/look.mjs` | takes pictures of any stop, sky or section with real graphics |
 
 Preview: run `node tools/serve.mjs` and open `http://localhost:4519/autopilot/`. It serves only this folder, only to your own computer. Add `?sky=night`, `dawn`, `day` or `dusk` to see each sky, `?still` to stop the motion, and `?q=low`, `mid` or `high` for each quality level.
