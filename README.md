@@ -35,7 +35,7 @@ The sky follows Eastern time. Below the grass: what's growing, what's coming, an
 | `assets/app.js`, `assets/style.css`, `index.html` | the rest of the page |
 | `assets/vendor/three.js` | three.js, trimmed (MIT) |
 
-Preview: `python3 -m http.server` in this folder. Add `?sky=night`, `dawn`, `day` or `dusk` to see each sky, and `?still` to stop the motion.
+Preview: run `python3 -m http.server` in the folder above this one and open `/autopilot/`. Add `?sky=night`, `dawn`, `day` or `dusk` to see each sky, and `?still` to stop the motion.
 
 ## Using it for another agent
 
