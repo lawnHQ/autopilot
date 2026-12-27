@@ -13,7 +13,7 @@ const launch = () => pw.chromium.launch({ // each size gets its own browser: dra
 const bad = [], info = {}, sky = arg('sky');
 const SIZES = [['phone', 390, 844, 2], ['small', 340, 660, 1], ['tablet', 820, 1100, 1], ['desktop', 1440, 900, 1], ['laptop', 1366, 768, 1], ['wide', 1920, 1000, 1]];
 const visit = async ([name, w, h, dpr], still = true) => {
-  const b = await launch(), p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: arg('full') ? 1 : dpr, hasTouch: w < 800, isMobile: w < 800 }), er = []; p.setDefaultTimeout(90000);
+  const b = await launch(), p = await b.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: arg('full') ? 1 : dpr, hasTouch: w < 800, isMobile: w < 800 }), er = []; p.setDefaultTimeout(90000); if (!still) await p.addInitScript(() => addEventListener('DOMContentLoaded', () => { const s = document.createElement('style'); s.textContent = '#scene{width:240px!important;height:136px!important}'; document.head.append(s); })); // the moving test is about behaviour: a small picture keeps it quick without a graphics chip
   p.on('pageerror', e => er.push(e.message)); p.on('console', m => m.type() === 'error' && er.push(m.text())); p.on('response', r => r.status() >= 400 && er.push(`${r.status()} ${r.url()}`));
   await p.goto(`${url}?${still ? 'still' : 'q=low'}${sky ? '&sky=' + sky : ''}`, { waitUntil: 'load' }); await p.waitForFunction(() => document.documentElement.dataset.ready, null, { timeout: 90000 }).catch(() => er.push('the page never finished drawing'));
   const r = await p.evaluate(() => { const vis = e => { const r = e.getBoundingClientRect(); return r.width && r.height; }, d = document.documentElement;
