@@ -2,7 +2,7 @@
 
 A public page that shows what Mercury, Lawn & Land's AI agent, does for the Lawn & Land website: https://lawnandlandmarketing.com/autopilot/
 
-It is a living yard. Mercury drives a loop between six stops, and everything growing there is real work.
+It is a living yard, drawn in real 3D. Mercury drives a loop between six stops, and everything growing there is real work. Below it, the page shows which AI model does which part, and lets anyone follow one job step by step.
 
 | In the yard | What it is |
 |---|---|
@@ -16,6 +16,8 @@ It is a living yard. Mercury drives a loop between six stops, and everything gro
 
 The sky follows Eastern time. Below the grass: what's growing, what's coming, and one layer of soil per week of history.
 
+The page is public to anyone with the link, but search engines are told to stay away (a robots line here, a header on the website).
+
 ## How it stays true
 
 - A script on Mercury's server writes `content/data.json` from its own records every hour. **Nobody edits that file by hand.**
@@ -26,16 +28,20 @@ The sky follows Eastern time. Below the grass: what's growing, what's coming, an
 
 | File | What it holds |
 |---|---|
-| `content/workflow.json` | the title, the six stops and the rules, in plain words |
+| `content/workflow.json` | the title, the six stops, the AI models and their parts, and the rules, in plain words |
 | `content/notes.json` | Mercury's note and the yard decorations |
 | `content/plain.json` | plain-language versions of technical titles |
 | `content/jobs.json` | which stop a new scheduled job belongs to |
 | `content/data.json` | the record (script only) |
-| `assets/scene.js` | the 3D yard |
+| `assets/scene.js` | the 3D yard: camera, driving, time of day |
+| `assets/yard/` | what's in it: `materials` (surfaces and skies), `plants`, `build` (shed, greenhouse, decor), `mercury` (the mower), `post` (lens and light effects) |
+| `assets/mercury.webp` | Mercury's picture (`tools/look.mjs --portrait` takes a new one) |
 | `assets/app.js`, `assets/style.css`, `index.html` | the rest of the page |
-| `assets/vendor/three.js` | three.js, trimmed (MIT) |
+| `assets/vendor/three-188.js` | three.js, trimmed (MIT) |
+| `tools/check.mjs` | the automatic check, five sizes |
+| `tools/look.mjs` | takes pictures of any stop, sky or section with real graphics |
 
-Preview: run `python3 -m http.server` in the folder above this one and open `/autopilot/`. Add `?sky=night`, `dawn`, `day` or `dusk` to see each sky, and `?still` to stop the motion.
+Preview: run `node tools/serve.mjs` and open `http://localhost:4519/autopilot/`. It serves only this folder, only to your own computer. Add `?sky=night`, `dawn`, `day` or `dusk` to see each sky, `?still` to stop the motion, and `?q=low`, `mid` or `high` for each quality level.
 
 ## Using it for another agent
 

@@ -8,37 +8,53 @@
       "id": "find",
       "name": "Find",
       "place": "The seed bed",
-      "what": "Mercury looks for questions landscaping owners really ask, where no good answer exists yet. Each stake is a topic waiting its turn."
+      "what": "Mercury looks for questions landscaping owners really ask, where no good answer exists yet. Each stake is a topic waiting its turn.",
+      "who": [
+        "neon"
+      ]
     },
     {
       "id": "write",
       "name": "Write",
       "place": "The potting shed",
-      "what": "One AI model writes the page and backs every claim with a source. Podcast interviews become pages here too."
+      "what": "One AI model writes the page and backs every claim with a source. Podcast interviews become pages here too.",
+      "who": [
+        "sonnet",
+        "image"
+      ]
     },
     {
       "id": "check",
       "name": "Check",
       "place": "The greenhouse",
-      "what": "Different AI models check the facts, the photo and the writing. Weak drafts go back, often more than once. Each pot is an article in progress."
+      "what": "Different AI models check the facts, the photo and the writing. Weak drafts go back, often more than once. Each pot is an article in progress.",
+      "who": "judges"
     },
     {
       "id": "publish",
       "name": "Publish",
       "place": "The grove",
-      "what": "Whatever passes waits 24 hours so a person can stop it, then goes live. Every tree is an article. Every flowering bush is a podcast page."
+      "what": "Whatever passes waits 24 hours so a person can stop it, then goes live. Every tree is an article. Every flowering bush is a podcast page.",
+      "who": []
     },
     {
       "id": "watch",
       "name": "Watch",
       "place": "The weather station",
-      "what": "Every morning Mercury checks the site, the rankings and the competition, then improves pages that need it. Each flower out front is a page improvement."
+      "what": "Every morning Mercury checks the site, the rankings and the competition, then improves pages that need it. Each flower out front is a page improvement.",
+      "who": [
+        "sol"
+      ]
     },
     {
       "id": "fix",
       "name": "Fix",
       "place": "The workshop",
-      "what": "When something gets stuck, Mercury finds the cause and fixes it, even in its own tools. It only asks a person when it has to."
+      "what": "When something gets stuck, Mercury finds the cause and fixes it, even in its own tools. It only asks a person when it has to.",
+      "who": [
+        "sol",
+        "astra"
+      ]
     }
   ],
   "rules": [
@@ -57,6 +73,116 @@
     {
       "t": "Changes have to earn their place",
       "d": "Every improvement is due a check about four weeks later. If it hurt, the job is to undo it."
+    }
+  ],
+  "mercury": {
+    "title": "Mercury runs it. Six AI models do the work.",
+    "text": "Mercury is our agent. It keeps the calendar, hands each job to the right AI model, checks what comes back and moves it along. When one model is unavailable, it calls the next."
+  },
+  "crew": [
+    {
+      "id": "sonnet",
+      "role": "The writer",
+      "does": "Writes the pages, checks the facts in a separate run, and fixes whatever a grade sends back."
+    },
+    {
+      "id": "sol",
+      "role": "The groundskeeper",
+      "does": "Walks the site every morning, improves older pages, plans the photos and gets stuck work moving."
+    },
+    {
+      "id": "neon",
+      "role": "The scout",
+      "does": "Finds new topics. First in line to grade every article."
+    },
+    {
+      "id": "astra",
+      "role": "The judge",
+      "does": "Grades articles when the scout can't. Gives the second opinion when Mercury repairs itself."
+    },
+    {
+      "id": "image",
+      "role": "The photographer",
+      "does": "Makes the picture at the top of each article."
+    },
+    {
+      "id": "opus",
+      "role": "The backup",
+      "does": "Double-checks changes to our writing rules. Last in line to grade if every other judge is out."
+    }
+  ],
+  "parts": [
+    {
+      "t": "Find a topic",
+      "run": "Look for new article topics",
+      "then": [
+        "sol"
+      ]
+    },
+    {
+      "t": "Write the page",
+      "who": [
+        "sonnet"
+      ]
+    },
+    {
+      "t": "Check the facts",
+      "who": [
+        "sonnet"
+      ],
+      "note": "In a separate run from the one that wrote it"
+    },
+    {
+      "t": "Plan the photo",
+      "who": [
+        "sol"
+      ],
+      "then": [
+        "astra",
+        "opus"
+      ]
+    },
+    {
+      "t": "Make the photo",
+      "who": [
+        "image"
+      ]
+    },
+    {
+      "t": "Check the photo",
+      "who": [
+        "sol",
+        "sonnet"
+      ],
+      "note": "Both have to approve it"
+    },
+    {
+      "t": "Grade the article",
+      "who": "judges"
+    },
+    {
+      "t": "Fix what the grade flagged",
+      "who": [
+        "sonnet"
+      ]
+    },
+    {
+      "t": "Walk the site and fix broken pages",
+      "run": "Walk the site for broken pages and links"
+    },
+    {
+      "t": "Improve pages that are slipping",
+      "run": "Check Google rankings and competitors"
+    },
+    {
+      "t": "Get stuck work moving",
+      "run": "Unstick anything that's stuck"
+    },
+    {
+      "t": "Agree to Mercury's repairs on itself",
+      "who": [
+        "astra"
+      ]
     }
   ]
 }

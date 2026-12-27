@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>This website tends itself | Lawn &amp; Land Marketing</title>
 <meta name="description" content="Watch Mercury, our AI agent, find topics, publish pages and fix problems on the Lawn &amp; Land website. Real work, updated through the day.">
-<meta name="robots" content="noindex, follow">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <link rel="canonical" href="https://lawnandlandmarketing.com/autopilot/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="This website tends itself">
@@ -20,7 +20,15 @@
 <link rel="icon" href="assets/mark.webp">
 <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=512050f0">
+<!-- gives the yard's parts a new address when they change, so a browser never mixes old and new -->
+<script type="importmap">{"imports": {
+  "./assets/yard/build.js": "./assets/yard/build.js?v=1ac29cd1",
+  "./assets/yard/materials.js": "./assets/yard/materials.js?v=1ac29cd1",
+  "./assets/yard/mercury.js": "./assets/yard/mercury.js?v=1ac29cd1",
+  "./assets/yard/plants.js": "./assets/yard/plants.js?v=1ac29cd1",
+  "./assets/yard/post.js": "./assets/yard/post.js?v=1ac29cd1"
+}}</script>
+<link rel="stylesheet" href="assets/style.css?v=1ac29cd1">
 </head>
 <body>
 <header class="yard" id="yard">
@@ -53,6 +61,16 @@
     </div>
   </section>
 
+  <section class="soil merc" aria-labelledby="merc-h"><div class="in">
+    <div class="meet"><div><h2 id="merc-h"></h2><p class="sub" id="merc-p"></p></div><img src="assets/mercury.webp" alt="Mercury, drawn as a green robot mower with wings, parked on the lawn" width="1200" height="800" loading="lazy"></div>
+    <ul class="crew" id="crew"></ul>
+    <h3 class="ph">Who does which part</h3><p class="phn">Where there's more than one name, the next model steps in when the one before it is unavailable.</p><ol class="parts" id="parts"></ol></div></section>
+
+  <section class="soil follow" id="follow" aria-labelledby="fol-h"><div class="in">
+    <h2 id="fol-h">Follow one job, step by step</h2><p class="sub">Pick anything Mercury worked on. You'll see every step, when it happened and which model did it.</p>
+    <div class="kinds" id="kinds" role="group" aria-label="Kind of work"></div>
+    <div class="trip"><div class="pickl"><ol id="jobs"></ol><button type="button" id="morej"></button></div><div class="path" id="path" aria-live="polite"></div></div></div></section>
+
   <section class="soil growing" aria-labelledby="grow-h"><div class="in">
     <h2 id="grow-h">Growing now</h2><p class="sub" id="grow-sub"></p><ol class="pots" id="pots"></ol></div></section>
 
@@ -69,6 +87,6 @@
 </main>
 <footer class="soil foot"><div class="in"><p id="kept"></p><p><a href="https://lawnandlandmarketing.com/">Lawn &amp; Land Marketing</a> grows landscaping and lawn care companies.</p></div></footer>
 <noscript><p style="padding:2rem">This page needs JavaScript to draw the yard.</p></noscript>
-<script type="module" src="assets/app.js?v=512050f0"></script>
+<script type="module" src="assets/app.js?v=1ac29cd1"></script>
 </body>
 </html>
