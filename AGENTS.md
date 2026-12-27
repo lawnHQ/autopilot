@@ -14,3 +14,4 @@ This repo is **public**. Read this before touching it.
 10. **Who did what is a fact too.** Which model did a step comes from the record. If the record doesn't say, the page says we didn't record it. Never guess a model. The roles and the "who does which part" list are in `content/workflow.json` (`crew`, `parts`); change them only when Mercury's jobs really change.
 11. **Not for search engines.** The robots line in `index.html` and the header on the website keep this page out of Google. Neither comes off without Matt's yes.
 12. **A new file in `assets/yard/`** also needs a line in the import map in `index.html`, or browsers can mix old and new parts.
+13. **The button at the top answers one question: does a person have to do anything?** It only says yes when Mercury has really asked someone something, and tapping it always says what to do and how. Never show a problem without the next step. No vague lines like "waiting on a person".

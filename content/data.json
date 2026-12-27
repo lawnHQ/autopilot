@@ -1,18 +1,19 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T12:50-05:00",
+ "generatedAt": "2026-12-27T13:42-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
-  "t": "Everything is running. 1 article is waiting on a person."
+  "t": "Everything is running.",
+  "asks": []
  },
  "totals": {
-  "articles": 14,
+  "articles": 15,
   "episodes": 17,
   "improvements": 24,
   "fixes": 14,
   "research": 8,
-  "posts": 83,
+  "posts": 84,
   "improving": 4
  },
  "stops": {
@@ -38,18 +39,18 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-27T09:30:38.725880-05:00",
+    "at": "2026-12-27T13:30:40.795724-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-27T13:30:00-05:00",
-    "t": "Move articles through their checks"
+    "at": "2026-12-28T06:10:00-05:00",
+    "t": "Update the writing rules to match Google, OpenAI and Anthropic"
    }
   },
   "publish": {
    "last": {
-    "at": "2026-12-21T15:08:34-05:00",
-    "t": "Published Commercial Landscaping Marketing: The System That Gets You In Front of Property Managers and HOA Boards"
+    "at": "2026-12-27T13:32:00-05:00",
+    "t": "Published Meta Ad Benchmarks for Lawn Care and Landscaping: What 1,874 Real Leads Cost in 2026"
    },
    "next": {
     "at": "2026-12-28T04:00:00-05:00",
@@ -68,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-27T12:30:27.897350-05:00",
+    "at": "2026-12-27T13:30:29.721316-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -85,7 +86,7 @@
      "k": "episode",
      "t": "What Mark Gilliland's Greenz Outdoor Services story teaches landscapers",
      "u": "https://lawnandlandmarketing.com/resources/blog/mark-gilliland-greenz-outdoor-services-mowing-to-hardscape/",
-     "j": 54
+     "j": 55
     }
    ]
   },
@@ -106,25 +107,25 @@
      "k": "improve",
      "t": "Rewrote the hardscape page around what contractors search for",
      "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
-     "j": 50
+     "j": 51
     },
     {
      "k": "episode",
      "t": "What Luke Bunting's Harpwell Gardens and Landscape story teaches landscapers",
      "u": "https://lawnandlandmarketing.com/resources/blog/luke-bunting-harpwell-gardens-landscape-customer-communication/",
-     "j": 51
+     "j": 52
     },
     {
      "k": "article",
      "t": "What Google's AI Overviews Actually Show for Landscaping Searches, and the Pattern That Earns a Citation",
      "u": "https://lawnandlandmarketing.com/resources/blog/ai-overviews-landscaping-searches/",
-     "j": 52
+     "j": 53
     },
     {
      "k": "article",
      "t": "Google Business Profile for Landscapers: The Setup That Actually Wins Map-Pack Calls",
      "u": "https://lawnandlandmarketing.com/resources/blog/google-business-profile-for-landscapers/",
-     "j": 53
+     "j": 54
     }
    ]
   },
@@ -135,7 +136,7 @@
      "k": "episode",
      "t": "What Melissa Langer's Landscape Architecture Practice Teaches About Building From a Plan",
      "u": "https://lawnandlandmarketing.com/resources/blog/melissa-langer-landscape-architecture-plan-before-you-build/",
-     "j": 49
+     "j": 50
     }
    ]
   },
@@ -173,25 +174,25 @@
      "k": "improve",
      "t": "Made the landscaping page answer what owners search for",
      "u": "https://lawnandlandmarketing.com/industries/landscaping/",
-     "j": 45
+     "j": 46
     },
     {
      "k": "improve",
      "t": "Linked new articles to our main trade pages",
      "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
-     "j": 46
+     "j": 47
     },
     {
      "k": "episode",
      "t": "What Johnny Kunen's Native NY Gardens Story Teaches About Winning Work Without Paid Ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/johnny-kunen-native-ny-gardens-urban-landscaping/",
-     "j": 47
+     "j": 48
     },
     {
      "k": "article",
      "t": "Landscaping Business Software: Jobber vs. Aspire vs. LMN vs. Service Autopilot vs. SingleOps",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-software/",
-     "j": 48
+     "j": 49
     }
    ]
   },
@@ -212,13 +213,13 @@
      "k": "improve",
      "t": "Refreshed the guide to choosing a green industry agency",
      "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
-     "j": 42
+     "j": 43
     },
     {
      "k": "article",
      "t": "How to Get Commercial Landscaping Contracts: Bids, HOAs, and the Proof Property Managers Check First",
      "u": "https://lawnandlandmarketing.com/resources/blog/how-to-get-commercial-landscaping-contracts/",
-     "j": 43
+     "j": 44
     }
    ]
   },
@@ -229,7 +230,7 @@
      "k": "episode",
      "t": "What Alex Barth's Troy's Tropics Story Teaches About Growing a Landscape Division From a Nursery",
      "u": "https://lawnandlandmarketing.com/resources/blog/alex-barth-troys-tropics-nursery-to-landscaping/",
-     "j": 41
+     "j": 42
     }
    ]
   },
@@ -240,13 +241,13 @@
      "k": "article",
      "t": "Land Clearing Cost Per Acre: A Pricing Worksheet for Contractors, Not Just a National Average",
      "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-cost-per-acre/",
-     "j": 39
+     "j": 40
     },
     {
      "k": "improve",
      "t": "Linked the Johnny Kunen episode to our trade pages",
      "u": "https://lawnandlandmarketing.com/resources/blog/ai-search-optimization-for-landscapers/",
-     "j": 40
+     "j": 41
     }
    ]
   },
@@ -267,7 +268,7 @@
      "k": "episode",
      "t": "What Grant Beatt's GreenEdge Technologies and GreenTech Landscape Management Story Teaches About Maintenance-First Growth",
      "u": "https://lawnandlandmarketing.com/resources/blog/grant-beatt-greenedge-greentech-maintenance-before-design/",
-     "j": 36
+     "j": 37
     }
    ]
   },
@@ -278,7 +279,7 @@
      "k": "article",
      "t": "Landscaping Business Hiring: How to Build a Recruiting Ad Funnel That Fills Crews",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-hiring/",
-     "j": 34
+     "j": 35
     }
    ]
   },
@@ -289,7 +290,7 @@
      "k": "episode",
      "t": "What Matt Colwell's Bee Green Lawn Care Story Teaches About Hiring for Character and Earning Retention",
      "u": "https://lawnandlandmarketing.com/resources/blog/matt-colwell-bee-green-lawn-care-hiring-and-retention/",
-     "j": 33
+     "j": 34
     }
    ]
   },
@@ -300,13 +301,13 @@
      "k": "episode",
      "t": "What Levi Schroeder's Levi's Lawn Care Story Teaches About Growing Debt-Free",
      "u": "https://lawnandlandmarketing.com/resources/blog/levi-schroeder-levis-lawn-care-debt-free-growth/",
-     "j": 30
+     "j": 31
     },
     {
      "k": "article",
      "t": "Mowing Route Density: The Owner's Worksheet for Tighter, More Profitable Routes",
      "u": "https://lawnandlandmarketing.com/resources/blog/mowing-route-density/",
-     "j": 32
+     "j": 33
     }
    ]
   },
@@ -327,7 +328,7 @@
      "k": "episode",
      "t": "What Ryan Dittes's RD's Total Lawn Story Teaches About Building a Brand That Earns Its Own Reviews",
      "u": "https://lawnandlandmarketing.com/resources/blog/ryan-dittes-rds-total-lawn-review-engine/",
-     "j": 29
+     "j": 30
     }
    ]
   },
@@ -338,7 +339,7 @@
      "k": "article",
      "t": "Is a Landscaping Business Profitable? The Real Margin Numbers, by Service Line",
      "u": "https://lawnandlandmarketing.com/resources/blog/is-a-landscaping-business-profitable/",
-     "j": 28
+     "j": 29
     }
    ]
   },
@@ -349,7 +350,7 @@
      "k": "episode",
      "t": "What Ken Murray's Murray's Lawn Care Story Teaches About Winning Leads With Content, Not Ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/ken-murray-murrays-lawn-care-organic-content-pricing/",
-     "j": 27
+     "j": 28
     }
    ]
   },
@@ -360,7 +361,7 @@
      "k": "episode",
      "t": "What John and Julia Brown's Lawn and Land Services Story Teaches About Starting Over",
      "u": "https://lawnandlandmarketing.com/resources/blog/john-julia-brown-lawn-and-land-services-starting-over-in-florida/",
-     "j": 26
+     "j": 27
     }
    ]
   },
@@ -381,7 +382,7 @@
      "k": "episode",
      "t": "What Chad Sutter's Sutter Lawns Story Teaches About Staying Lean to Outlast the Competition",
      "u": "https://lawnandlandmarketing.com/resources/blog/chad-sutter-sutter-lawns-conservative-growth/",
-     "j": 25
+     "j": 26
     }
    ]
   },
@@ -392,7 +393,7 @@
      "k": "article",
      "t": "Mulch Advertising: How to Time It, Write It, and Follow Up Before Leads Go Cold",
      "u": "https://lawnandlandmarketing.com/resources/blog/mulch-advertising/",
-     "j": 24
+     "j": 25
     }
    ]
   },
@@ -403,7 +404,7 @@
      "k": "episode",
      "t": "What Brandon Olson's Olson Outdoors Story Teaches About Diversifying Without Losing the Core Business",
      "u": "https://lawnandlandmarketing.com/resources/blog/brandon-olson-olson-outdoors-diversifying-beyond-mowing/",
-     "j": 23
+     "j": 24
     },
     {
      "k": "fix",
@@ -432,37 +433,37 @@
      "k": "episode",
      "t": "What Brian Taylor's Countryside Lawn Care Story Teaches About Reliability Over Flash",
      "u": "https://lawnandlandmarketing.com/resources/blog/brian-taylor-countryside-lawn-care-reliability-over-flash/",
-     "j": 22
+     "j": 23
     },
     {
      "k": "improve",
      "t": "Answer landscaping and lawn care buyer questions",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/",
-     "j": 31
+     "j": 32
     },
     {
      "k": "improve",
      "t": "Made the agency guide match what owners search for",
      "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
-     "j": 35
+     "j": 36
     },
     {
      "k": "episode",
      "t": "What Cameron Gaskin-Aukett's From The Ground Up Landscape Design Story Teaches About Moving From Mowing to Design-Build",
      "u": "https://lawnandlandmarketing.com/resources/blog/cameron-gaskin-aukett-from-the-ground-up-landscaping-design-build/",
-     "j": 37
+     "j": 38
     },
     {
      "k": "improve",
      "t": "Answer priority buyer questions for landscaping and hardscape",
      "u": "https://lawnandlandmarketing.com/industries/landscaping/",
-     "j": 38
+     "j": 39
     },
     {
      "k": "episode",
      "t": "What Couri Leuschner's Botanical Solutions Story Teaches About Staying in Your Lane",
      "u": "https://lawnandlandmarketing.com/resources/blog/couri-leuschner-botanical-solutions-plant-health-care/",
-     "j": 44
+     "j": 45
     }
    ]
   },
@@ -492,7 +493,7 @@
      "k": "episode",
      "t": "What Scott's Greener Grass Story Teaches About Building an Organic Lawn Care Business",
      "u": "https://lawnandlandmarketing.com/resources/blog/scott-greener-grass-organic-lawn-care/",
-     "j": 21
+     "j": 22
     }
    ]
   },
@@ -513,13 +514,13 @@
      "k": "improve",
      "t": "Make the land clearing guide answer lead-screening questions",
      "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/",
-     "j": 19
+     "j": 20
     },
     {
      "k": "article",
      "t": "How to Bid Landscaping Jobs: A Worksheet for Scope, Capacity, and Trust, Not Just Price",
      "u": "https://lawnandlandmarketing.com/resources/blog/how-to-bid-landscaping-jobs/",
-     "j": 20
+     "j": 21
     },
     {
      "k": "fix",
@@ -766,7 +767,18 @@
     {
      "k": "fix",
      "t": "Repaired one of its own scripts, with a test and a second opinion",
-     "j": 55
+     "j": 56
+    }
+   ]
+  },
+  {
+   "d": "2026-12-27",
+   "ev": [
+    {
+     "k": "article",
+     "t": "Meta Ad Benchmarks for Lawn Care and Landscaping: What 1,874 Real Leads Cost in 2026",
+     "u": "https://lawnandlandmarketing.com/resources/blog/lawn-care-landscaping-meta-ad-benchmarks/",
+     "j": 19
     }
    ]
   }
@@ -784,28 +796,21 @@
    "s": 4,
    "note": "Passed every check. Goes live next",
    "d": "2026-12-17",
-   "j": 58
+   "j": 59
   },
   {
    "t": "Buying a Landscaping Business: How to Make Sure the Marketing Survives Closing",
    "s": 4,
    "note": "Passed every check. Goes live next",
    "d": "2026-12-22",
-   "j": 57
+   "j": 58
   },
   {
    "t": "How to Price Landscaping Jobs: A Worksheet Built on Your Real Costs, Not a Guess",
    "s": 4,
    "note": "Passed every check. Goes live next",
    "d": "2026-12-24",
-   "j": 56
-  },
-  {
-   "t": "Meta Ad Benchmarks for Lawn Care and Landscaping (2026)",
-   "s": 3,
-   "note": "Waiting on a person's call",
-   "d": "2026-12-06",
-   "j": 59
+   "j": 57
   }
  ],
  "topics": [
@@ -882,7 +887,7 @@
   {
    "t": "Move articles through their checks",
    "s": "check",
-   "at": "2026-12-27T13:30:00-05:00"
+   "at": "2026-12-28T09:30:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
@@ -1562,6 +1567,53 @@
    {
     "a": "live",
     "at": "2026-12-08T16:37-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-06T23:36-05:00",
+    "w": "team"
+   },
+   {
+    "a": "team",
+    "at": "2026-12-06T23:37-05:00",
+    "w": "team"
+   },
+   {
+    "a": "team",
+    "at": "2026-12-07T09:08-05:00",
+    "w": "team"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-07T13:39-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-07T13:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-08T09:32-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 93,
+    "ok": true
+   },
+   {
+    "a": "team",
+    "at": "2026-12-27T13:31-05:00",
+    "w": "team"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-27T13:32-05:00"
    }
   ],
   [
@@ -2648,48 +2700,6 @@
    {
     "a": "wait",
     "t": "Passed every check. Goes live next"
-   }
-  ],
-  [
-   {
-    "a": "write",
-    "at": "2026-12-06T23:36-05:00",
-    "w": "team"
-   },
-   {
-    "a": "team",
-    "at": "2026-12-06T23:37-05:00",
-    "w": "team"
-   },
-   {
-    "a": "team",
-    "at": "2026-12-07T09:08-05:00",
-    "w": "team"
-   },
-   {
-    "a": "photo",
-    "at": "2026-12-07T13:39-05:00",
-    "w": "image",
-    "m": "ChatGPT Images"
-   },
-   {
-    "a": "look",
-    "at": "2026-12-07T13:42-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet",
-    "ok": true
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-08T09:32-05:00",
-    "w": "other",
-    "m": "GPT",
-    "n": 93,
-    "ok": true
-   },
-   {
-    "a": "wait",
-    "t": "Waiting on a person's call"
    }
   ],
   [

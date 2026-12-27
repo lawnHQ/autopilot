@@ -22,21 +22,22 @@
 <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <!-- gives the yard's parts a new address when they change, so a browser never mixes old and new -->
 <script type="importmap">{"imports": {
-  "./assets/yard/build.js": "./assets/yard/build.js?v=cf2e7992",
-  "./assets/yard/materials.js": "./assets/yard/materials.js?v=cf2e7992",
-  "./assets/yard/mercury.js": "./assets/yard/mercury.js?v=cf2e7992",
-  "./assets/yard/plants.js": "./assets/yard/plants.js?v=cf2e7992",
-  "./assets/yard/post.js": "./assets/yard/post.js?v=cf2e7992"
+  "./assets/yard/build.js": "./assets/yard/build.js?v=07600532",
+  "./assets/yard/materials.js": "./assets/yard/materials.js?v=07600532",
+  "./assets/yard/mercury.js": "./assets/yard/mercury.js?v=07600532",
+  "./assets/yard/plants.js": "./assets/yard/plants.js?v=07600532",
+  "./assets/yard/post.js": "./assets/yard/post.js?v=07600532"
 }}</script>
-<link rel="stylesheet" href="assets/style.css?v=cf2e7992">
+<link rel="stylesheet" href="assets/style.css?v=07600532">
 </head>
 <body>
 <header class="yard" id="yard">
   <canvas id="scene" aria-hidden="true"></canvas>
   <div class="bar">
     <a class="logo" href="https://lawnandlandmarketing.com/"><img src="assets/logo.webp" alt="Lawn &amp; Land Marketing" width="520" height="107"></a>
-    <p class="status" id="status" role="status"></p>
+    <button class="status" id="status" type="button" popovertarget="now" aria-haspopup="dialog"></button>
   </div>
+  <div class="now" id="now" popover role="dialog" aria-labelledby="now-h"></div>
   <div class="lead">
     <h1 id="title">This website tends itself</h1>
     <p id="intro"></p>
@@ -87,6 +88,6 @@
 </main>
 <footer class="soil foot"><div class="in"><p id="kept"></p><p><a href="https://lawnandlandmarketing.com/">Lawn &amp; Land Marketing</a> grows landscaping and lawn care companies.</p></div></footer>
 <noscript><p style="padding:2rem">This page needs JavaScript to draw the yard.</p></noscript>
-<script type="module" src="assets/app.js?v=cf2e7992"></script>
+<script type="module" src="assets/app.js?v=07600532"></script>
 </body>
 </html>
