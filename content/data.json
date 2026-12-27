@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T23:45-05:00",
+ "generatedAt": "2026-12-26T23:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -84,7 +84,8 @@
     {
      "k": "episode",
      "t": "What Mark Gilliland's Greenz Outdoor Services story teaches landscapers",
-     "u": "https://lawnandlandmarketing.com/resources/blog/mark-gilliland-greenz-outdoor-services-mowing-to-hardscape/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/mark-gilliland-greenz-outdoor-services-mowing-to-hardscape/",
+     "j": 54
     }
    ]
   },
@@ -104,22 +105,26 @@
     {
      "k": "improve",
      "t": "Rewrote the hardscape page around what contractors search for",
-     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/"
+     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
+     "j": 50
     },
     {
      "k": "episode",
      "t": "What Luke Bunting's Harpwell Gardens and Landscape story teaches landscapers",
-     "u": "https://lawnandlandmarketing.com/resources/blog/luke-bunting-harpwell-gardens-landscape-customer-communication/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/luke-bunting-harpwell-gardens-landscape-customer-communication/",
+     "j": 51
     },
     {
      "k": "article",
      "t": "What Google's AI Overviews Actually Show for Landscaping Searches, and the Pattern That Earns a Citation",
-     "u": "https://lawnandlandmarketing.com/resources/blog/ai-overviews-landscaping-searches/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/ai-overviews-landscaping-searches/",
+     "j": 52
     },
     {
      "k": "article",
      "t": "Google Business Profile for Landscapers: The Setup That Actually Wins Map-Pack Calls",
-     "u": "https://lawnandlandmarketing.com/resources/blog/google-business-profile-for-landscapers/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/google-business-profile-for-landscapers/",
+     "j": 53
     }
    ]
   },
@@ -129,7 +134,8 @@
     {
      "k": "episode",
      "t": "What Melissa Langer's Landscape Architecture Practice Teaches About Building From a Plan",
-     "u": "https://lawnandlandmarketing.com/resources/blog/melissa-langer-landscape-architecture-plan-before-you-build/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/melissa-langer-landscape-architecture-plan-before-you-build/",
+     "j": 49
     }
    ]
   },
@@ -166,22 +172,26 @@
     {
      "k": "improve",
      "t": "Made the landscaping page answer what owners search for",
-     "u": "https://lawnandlandmarketing.com/industries/landscaping/"
+     "u": "https://lawnandlandmarketing.com/industries/landscaping/",
+     "j": 45
     },
     {
      "k": "improve",
      "t": "Linked new articles to our main trade pages",
-     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
+     "j": 46
     },
     {
      "k": "episode",
      "t": "What Johnny Kunen's Native NY Gardens Story Teaches About Winning Work Without Paid Ads",
-     "u": "https://lawnandlandmarketing.com/resources/blog/johnny-kunen-native-ny-gardens-urban-landscaping/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/johnny-kunen-native-ny-gardens-urban-landscaping/",
+     "j": 47
     },
     {
      "k": "article",
      "t": "Landscaping Business Software: Jobber vs. Aspire vs. LMN vs. Service Autopilot vs. SingleOps",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-software/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-software/",
+     "j": 48
     }
    ]
   },
@@ -201,12 +211,14 @@
     {
      "k": "improve",
      "t": "Refreshed the guide to choosing a green industry agency",
-     "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
+     "j": 42
     },
     {
      "k": "article",
      "t": "How to Get Commercial Landscaping Contracts: Bids, HOAs, and the Proof Property Managers Check First",
-     "u": "https://lawnandlandmarketing.com/resources/blog/how-to-get-commercial-landscaping-contracts/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/how-to-get-commercial-landscaping-contracts/",
+     "j": 43
     }
    ]
   },
@@ -216,7 +228,8 @@
     {
      "k": "episode",
      "t": "What Alex Barth's Troy's Tropics Story Teaches About Growing a Landscape Division From a Nursery",
-     "u": "https://lawnandlandmarketing.com/resources/blog/alex-barth-troys-tropics-nursery-to-landscaping/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/alex-barth-troys-tropics-nursery-to-landscaping/",
+     "j": 41
     }
    ]
   },
@@ -226,12 +239,14 @@
     {
      "k": "article",
      "t": "Land Clearing Cost Per Acre: A Pricing Worksheet for Contractors, Not Just a National Average",
-     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-cost-per-acre/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-cost-per-acre/",
+     "j": 39
     },
     {
      "k": "improve",
      "t": "Linked the Johnny Kunen episode to our trade pages",
-     "u": "https://lawnandlandmarketing.com/resources/blog/ai-search-optimization-for-landscapers/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/ai-search-optimization-for-landscapers/",
+     "j": 40
     }
    ]
   },
@@ -251,7 +266,8 @@
     {
      "k": "episode",
      "t": "What Grant Beatt's GreenEdge Technologies and GreenTech Landscape Management Story Teaches About Maintenance-First Growth",
-     "u": "https://lawnandlandmarketing.com/resources/blog/grant-beatt-greenedge-greentech-maintenance-before-design/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/grant-beatt-greenedge-greentech-maintenance-before-design/",
+     "j": 36
     }
    ]
   },
@@ -261,7 +277,8 @@
     {
      "k": "article",
      "t": "Landscaping Business Hiring: How to Build a Recruiting Ad Funnel That Fills Crews",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-hiring/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-hiring/",
+     "j": 34
     }
    ]
   },
@@ -271,7 +288,8 @@
     {
      "k": "episode",
      "t": "What Matt Colwell's Bee Green Lawn Care Story Teaches About Hiring for Character and Earning Retention",
-     "u": "https://lawnandlandmarketing.com/resources/blog/matt-colwell-bee-green-lawn-care-hiring-and-retention/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/matt-colwell-bee-green-lawn-care-hiring-and-retention/",
+     "j": 33
     }
    ]
   },
@@ -281,12 +299,14 @@
     {
      "k": "episode",
      "t": "What Levi Schroeder's Levi's Lawn Care Story Teaches About Growing Debt-Free",
-     "u": "https://lawnandlandmarketing.com/resources/blog/levi-schroeder-levis-lawn-care-debt-free-growth/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/levi-schroeder-levis-lawn-care-debt-free-growth/",
+     "j": 30
     },
     {
      "k": "article",
      "t": "Mowing Route Density: The Owner's Worksheet for Tighter, More Profitable Routes",
-     "u": "https://lawnandlandmarketing.com/resources/blog/mowing-route-density/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/mowing-route-density/",
+     "j": 32
     }
    ]
   },
@@ -306,7 +326,8 @@
     {
      "k": "episode",
      "t": "What Ryan Dittes's RD's Total Lawn Story Teaches About Building a Brand That Earns Its Own Reviews",
-     "u": "https://lawnandlandmarketing.com/resources/blog/ryan-dittes-rds-total-lawn-review-engine/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/ryan-dittes-rds-total-lawn-review-engine/",
+     "j": 29
     }
    ]
   },
@@ -316,7 +337,8 @@
     {
      "k": "article",
      "t": "Is a Landscaping Business Profitable? The Real Margin Numbers, by Service Line",
-     "u": "https://lawnandlandmarketing.com/resources/blog/is-a-landscaping-business-profitable/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/is-a-landscaping-business-profitable/",
+     "j": 28
     }
    ]
   },
@@ -326,7 +348,8 @@
     {
      "k": "episode",
      "t": "What Ken Murray's Murray's Lawn Care Story Teaches About Winning Leads With Content, Not Ads",
-     "u": "https://lawnandlandmarketing.com/resources/blog/ken-murray-murrays-lawn-care-organic-content-pricing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/ken-murray-murrays-lawn-care-organic-content-pricing/",
+     "j": 27
     }
    ]
   },
@@ -336,7 +359,8 @@
     {
      "k": "episode",
      "t": "What John and Julia Brown's Lawn and Land Services Story Teaches About Starting Over",
-     "u": "https://lawnandlandmarketing.com/resources/blog/john-julia-brown-lawn-and-land-services-starting-over-in-florida/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/john-julia-brown-lawn-and-land-services-starting-over-in-florida/",
+     "j": 26
     }
    ]
   },
@@ -356,7 +380,8 @@
     {
      "k": "episode",
      "t": "What Chad Sutter's Sutter Lawns Story Teaches About Staying Lean to Outlast the Competition",
-     "u": "https://lawnandlandmarketing.com/resources/blog/chad-sutter-sutter-lawns-conservative-growth/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/chad-sutter-sutter-lawns-conservative-growth/",
+     "j": 25
     }
    ]
   },
@@ -366,7 +391,8 @@
     {
      "k": "article",
      "t": "Mulch Advertising: How to Time It, Write It, and Follow Up Before Leads Go Cold",
-     "u": "https://lawnandlandmarketing.com/resources/blog/mulch-advertising/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/mulch-advertising/",
+     "j": 24
     }
    ]
   },
@@ -376,7 +402,8 @@
     {
      "k": "episode",
      "t": "What Brandon Olson's Olson Outdoors Story Teaches About Diversifying Without Losing the Core Business",
-     "u": "https://lawnandlandmarketing.com/resources/blog/brandon-olson-olson-outdoors-diversifying-beyond-mowing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/brandon-olson-olson-outdoors-diversifying-beyond-mowing/",
+     "j": 23
     },
     {
      "k": "fix",
@@ -398,37 +425,44 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "GPT Luna 5.6"
     },
     {
      "k": "episode",
      "t": "What Brian Taylor's Countryside Lawn Care Story Teaches About Reliability Over Flash",
-     "u": "https://lawnandlandmarketing.com/resources/blog/brian-taylor-countryside-lawn-care-reliability-over-flash/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/brian-taylor-countryside-lawn-care-reliability-over-flash/",
+     "j": 22
     },
     {
      "k": "improve",
      "t": "Answer landscaping and lawn care buyer questions",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/",
+     "j": 31
     },
     {
      "k": "improve",
      "t": "Made the agency guide match what owners search for",
-     "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
+     "j": 35
     },
     {
      "k": "episode",
      "t": "What Cameron Gaskin-Aukett's From The Ground Up Landscape Design Story Teaches About Moving From Mowing to Design-Build",
-     "u": "https://lawnandlandmarketing.com/resources/blog/cameron-gaskin-aukett-from-the-ground-up-landscaping-design-build/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/cameron-gaskin-aukett-from-the-ground-up-landscaping-design-build/",
+     "j": 37
     },
     {
      "k": "improve",
      "t": "Answer priority buyer questions for landscaping and hardscape",
-     "u": "https://lawnandlandmarketing.com/industries/landscaping/"
+     "u": "https://lawnandlandmarketing.com/industries/landscaping/",
+     "j": 38
     },
     {
      "k": "episode",
      "t": "What Couri Leuschner's Botanical Solutions Story Teaches About Staying in Your Lane",
-     "u": "https://lawnandlandmarketing.com/resources/blog/couri-leuschner-botanical-solutions-plant-health-care/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/couri-leuschner-botanical-solutions-plant-health-care/",
+     "j": 44
     }
    ]
   },
@@ -437,7 +471,8 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "GPT Luna 5.6"
     },
     {
      "k": "google",
@@ -456,7 +491,8 @@
     {
      "k": "episode",
      "t": "What Scott's Greener Grass Story Teaches About Building an Organic Lawn Care Business",
-     "u": "https://lawnandlandmarketing.com/resources/blog/scott-greener-grass-organic-lawn-care/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/scott-greener-grass-organic-lawn-care/",
+     "j": 21
     }
    ]
   },
@@ -465,7 +501,8 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "GPT Luna 5.6"
     }
    ]
   },
@@ -475,12 +512,14 @@
     {
      "k": "improve",
      "t": "Make the land clearing guide answer lead-screening questions",
-     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/",
+     "j": 19
     },
     {
      "k": "article",
      "t": "How to Bid Landscaping Jobs: A Worksheet for Scope, Capacity, and Trust, Not Just Price",
-     "u": "https://lawnandlandmarketing.com/resources/blog/how-to-bid-landscaping-jobs/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/how-to-bid-landscaping-jobs/",
+     "j": 20
     },
     {
      "k": "fix",
@@ -493,12 +532,14 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "Gemini 4 Neon"
     },
     {
      "k": "improve",
      "t": "Help landscaping owners compare marketing partners",
-     "u": "https://lawnandlandmarketing.com/industries/landscaping/"
+     "u": "https://lawnandlandmarketing.com/industries/landscaping/",
+     "j": 18
     },
     {
      "k": "google",
@@ -512,22 +553,26 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "Gemini 4 Neon"
     },
     {
      "k": "improve",
      "t": "Added more ways into the landscaping marketing guide",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/",
+     "j": 15
     },
     {
      "k": "article",
      "t": "Landscape Design Marketing: The Channel Order That Wins Five-Figure Projects",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
+     "j": 16
     },
     {
      "k": "improve",
      "t": "Help hardscape owners choose the next marketing channel",
-     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/"
+     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
+     "j": 17
     },
     {
      "k": "fix",
@@ -559,22 +604,26 @@
     {
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 3",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
+     "j": 7
     },
     {
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 2",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/",
+     "j": 8
     },
     {
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 1",
-     "u": "https://lawnandlandmarketing.com/resources/blog/hardscape-design-software/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/hardscape-design-software/",
+     "j": 9
     },
     {
      "k": "article",
      "t": "Landscaping Estimating Software: The Tools That Change How You Bid",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/",
+     "j": 13
     }
    ]
   },
@@ -583,27 +632,32 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "Gemini 4 Neon"
     },
     {
      "k": "improve",
      "t": "Help green-industry owners evaluate marketing agencies",
-     "u": "https://lawnandlandmarketing.com/resources/blog/green-industry-marketing-agency/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/green-industry-marketing-agency/",
+     "j": 10
     },
     {
      "k": "improve",
      "t": "Explained hardscaping SEO more clearly and added helpful links",
-     "u": "https://lawnandlandmarketing.com/marketing-services/outdoor-living-seo/"
+     "u": "https://lawnandlandmarketing.com/marketing-services/outdoor-living-seo/",
+     "j": 11
     },
     {
      "k": "improve",
      "t": "Helped landscapers decide who to reach before choosing where to advertise",
-     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
+     "j": 12
     },
     {
      "k": "improve",
      "t": "Clarify lawn care advertising choices and link the answer",
-     "u": "https://lawnandlandmarketing.com/industries/lawn-care/"
+     "u": "https://lawnandlandmarketing.com/industries/lawn-care/",
+     "j": 14
     },
     {
      "k": "google",
@@ -634,12 +688,14 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "Gemini 4 Neon"
     },
     {
      "k": "improve",
      "t": "Help land clearing owners choose between Google and Facebook ads",
-     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/",
+     "j": 6
     }
    ]
   },
@@ -649,22 +705,26 @@
     {
      "k": "improve",
      "t": "Show landscapers which service page to fix first",
-     "u": "https://lawnandlandmarketing.com/marketing-services/landscaping-seo/"
+     "u": "https://lawnandlandmarketing.com/marketing-services/landscaping-seo/",
+     "j": 2
     },
     {
      "k": "improve",
      "t": "Showed design-build owners what to put on the page their ad links to",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
+     "j": 3
     },
     {
      "k": "article",
      "t": "Landscaping Scheduling Software: The Routing, Rain-Delay, and Follow-Up Features That Actually Matter",
-     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-scheduling-software/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-scheduling-software/",
+     "j": 4
     },
     {
      "k": "article",
      "t": "Commercial Landscaping Marketing: The System That Gets You In Front of Property Managers and HOA Boards",
-     "u": "https://lawnandlandmarketing.com/resources/blog/commercial-landscaping-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/commercial-landscaping-marketing/",
+     "j": 5
     }
    ]
   },
@@ -683,17 +743,20 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics"
+     "t": "Lined up new article topics",
+     "w": "GPT Sol 6.2"
     },
     {
      "k": "improve",
      "t": "Show landscapers how to get more jobs without ads",
-     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/"
+     "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
+     "j": 0
     },
     {
      "k": "improve",
      "t": "Show hardscape owners how to judge marketing results",
-     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/"
+     "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
+     "j": 1
     }
    ]
   },
@@ -702,7 +765,8 @@
    "ev": [
     {
      "k": "fix",
-     "t": "Repaired one of its own scripts, with a test and a second opinion"
+     "t": "Repaired one of its own scripts, with a test and a second opinion",
+     "j": 55
     }
    ]
   }
@@ -712,31 +776,36 @@
    "t": "Managing a Landscaping Business: The Weekly System That Turns an Operator Into a CEO",
    "s": 4,
    "note": "Passed every check. Goes live next",
-   "d": "2026-12-04"
+   "d": "2026-12-04",
+   "j": 60
   },
   {
    "t": "Landscaping Billing Software: The Comparison Built Around How You Actually Get Paid",
    "s": 4,
    "note": "Passed every check. Goes live next",
-   "d": "2026-12-17"
+   "d": "2026-12-17",
+   "j": 58
   },
   {
    "t": "Buying a Landscaping Business: How to Make Sure the Marketing Survives Closing",
    "s": 4,
    "note": "Passed every check. Goes live next",
-   "d": "2026-12-22"
+   "d": "2026-12-22",
+   "j": 57
   },
   {
    "t": "How to Price Landscaping Jobs: A Worksheet Built on Your Real Costs, Not a Guess",
    "s": 4,
    "note": "Passed every check. Goes live next",
-   "d": "2026-12-24"
+   "d": "2026-12-24",
+   "j": 56
   },
   {
    "t": "Meta Ad Benchmarks for Lawn Care and Landscaping (2026)",
    "s": 3,
    "note": "Waiting on a person's call",
-   "d": "2026-12-06"
+   "d": "2026-12-06",
+   "j": 59
   }
  ],
  "topics": [
@@ -820,5 +889,1916 @@
    "s": "fix",
    "at": "2026-12-27T10:15:00-05:00"
   }
+ ],
+ "crew": {
+  "neon": "Gemini 4 Neon",
+  "astra": "GPT Astra 6.3",
+  "sol": "GPT Sol 6.2",
+  "opus": "Claude Opus 5.6",
+  "sonnet": "Claude Sonnet",
+  "image": "ChatGPT Images"
+ },
+ "judges": [
+  "neon",
+  "astra",
+  "sol",
+  "opus"
+ ],
+ "runs": [
+  {
+   "t": "Look for new article topics",
+   "s": "find",
+   "w": "neon",
+   "m": "Gemini 4 Neon"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check"
+  },
+  {
+   "t": "Update the writing rules to match Google, OpenAI and Anthropic",
+   "s": "check"
+  },
+  {
+   "t": "Share the newest page on Google",
+   "s": "publish"
+  },
+  {
+   "t": "Walk the site for broken pages and links",
+   "s": "watch",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  },
+  {
+   "t": "Check Google rankings and competitors",
+   "s": "watch",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  },
+  {
+   "t": "Check Google search traffic",
+   "s": "watch"
+  },
+  {
+   "t": "Refresh older posts that are slipping",
+   "s": "watch",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  },
+  {
+   "t": "Measure what worked and undo what didn't",
+   "s": "watch",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  },
+  {
+   "t": "Clean up old pages that stopped helping",
+   "s": "watch",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  },
+  {
+   "t": "Unstick anything that's stuck",
+   "s": "fix",
+   "w": "sol",
+   "m": "GPT Sol 6.2"
+  }
+ ],
+ "trails": [
+  [
+   {
+    "a": "change",
+    "at": "2026-12-23T07:43-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-23T07:47-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-24T11:53-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-22T07:42-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-22T07:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-24T11:54-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-20T07:41-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-20T07:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-21T15:07-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-19T07:42-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-19T07:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-21T15:07-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-15T23:52-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-16T09:57-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-17T09:39-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-17T09:41-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-17T13:42-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 52,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-17T13:50-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-18T09:41-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 72,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-18T09:47-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-18T13:41-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-18T15:12-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-19T09:32-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 92,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-21T15:08-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-16T09:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-16T09:49-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-16T13:53-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-17T09:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-17T13:43-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 64,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-17T13:51-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-18T09:42-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-18T09:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-18T13:41-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 93,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-21T15:08-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-16T07:39-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-16T07:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-16T09:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-17T11:08-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-14T10:10-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-14T10:13-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-14T10:17-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-14T10:17-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-14T10:09-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-14T10:12-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-14T10:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-14T10:16-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-14T10:09-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-14T10:12-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-14T10:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-14T10:16-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-13T07:40-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-13T07:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-13T09:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-15T03:23-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-12T07:43-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-12T07:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-15T03:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-11T07:40-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-11T07:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-11T09:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-15T03:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-10T22:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-10T22:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-12T09:41-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-12T09:43-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-12T13:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-13T09:32-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 58,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-13T09:38-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-13T13:31-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 72,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-13T13:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-14T09:32-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 76,
+    "ok": false
+   },
+   {
+    "a": "team",
+    "at": "2026-12-14T09:39-05:00",
+    "w": "team"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-14T09:40-05:00",
+    "w": "neon",
+    "m": "Gemini 4 Neon",
+    "n": 92,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-14T09:42-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-10T07:42-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-10T07:46-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-10T09:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-15T03:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-09T07:45-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-09T07:48-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-10T21:56-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-08T16:51-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-08T16:55-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-09T09:38-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-09T09:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-09T13:32-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 72,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-09T13:38-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-10T09:30-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 90,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-10T21:56-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-08T07:45-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-08T07:48-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-10T21:57-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-07T07:46-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-07T07:49-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-12-07T09:32-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-08T16:37-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-06T07:45-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.1"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-06T07:48-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-07T19:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-02T02:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-02T02:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-02T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-02T13:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-03T09:31-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 60,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-03T09:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-03T13:31-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 73,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-03T13:36-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-04T09:38-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 78,
+    "ok": false
+   },
+   {
+    "a": "team",
+    "at": "2026-12-04T15:39-05:00",
+    "w": "team"
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-05T09:41-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-05T13:31-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 82,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-05T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-06T09:31-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 77,
+    "ok": false
+   },
+   {
+    "a": "team",
+    "at": "2026-12-07T00:13-05:00",
+    "w": "team"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-07T09:38-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 91,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-07T19:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-30T17:02-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-30T17:06-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-03T05:50-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-27T13:49-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-27T13:55-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T16:48-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-25T14:07-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-25T14:13-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-27T13:35-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-24T15:38-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-24T15:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-26T14:18-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-23T15:59-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-23T16:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-25T13:54-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-20T12:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-20T12:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-23T15:43-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-18T12:54-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-18T13:01-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-20T12:25-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-17T14:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-17T14:10-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-19T13:42-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-16T14:23-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-16T14:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-18T12:40-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-13T12:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-13T12:08-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-16T14:03-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-11-13T09:12-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-13T09:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-11-27T18:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T18:58-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-12T12:58-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-16T15:52-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-11T11:58-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-11T12:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-13T11:51-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-10T12:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-12T12:46-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-11-10T07:41-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-10T07:46-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-11-27T18:46-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T18:58-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-09T14:33-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-09T14:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-11T11:46-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-06T11:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-06T11:51-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-11-27T18:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T16:49-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-11-06T09:13-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-06T09:17-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-11-27T18:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T18:58-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-05T12:56-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-05T12:59-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-09T16:21-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-11-05T09:10-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-05T09:13-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-09T16:21-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-04T11:52-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-04T11:55-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-06T11:29-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-11-04T07:42-05:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-04T07:47-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-05T12:42-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-11-03T12:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-03T12:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-05T12:42-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-11-02T14:09-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-11-02T14:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "second",
+    "at": "2026-11-27T18:45-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-30T16:49-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-10-30T07:45-04:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-11-01T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-02T15:40-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-10-29T09:07-04:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-10-29T09:10-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-02T15:40-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-10-28T11:52-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-28T11:58-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-02T13:58-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-10-27T11:49-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-27T11:54-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-11-02T15:41-05:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-10-26T11:57-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-26T12:03-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-28T11:37-04:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-10-25T07:40-04:00"
+   },
+   {
+    "a": "check",
+    "at": "2026-10-25T07:43-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-26T13:12-04:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-10-23T10:14-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-23T10:19-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-26T11:38-04:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-10-22T10:54-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-22T10:58-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-26T13:12-04:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-10-20T10:47-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-21T23:48-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-26T13:13-04:00"
+   }
+  ],
+  [
+   {
+    "a": "episode",
+    "at": "2026-10-19T12:18-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-19T12:25-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-10-21T23:53-04:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-10-23T09:56-04:00"
+   }
+  ],
+  [
+   {
+    "a": "mend",
+    "at": "2026-12-25T22:39-05:00"
+   },
+   {
+    "a": "agree",
+    "at": "2026-12-25T22:39-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3"
+   },
+   {
+    "a": "fixed",
+    "at": "2026-12-25T22:39-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-24T12:10-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-24T12:14-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-24T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-24T13:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:56-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 64,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:05-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:07-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 82,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 89,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 88,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-26T09:33-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T13:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "wait",
+    "t": "Passed every check. Goes live next"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-22T12:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-22T12:35-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-22T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-22T13:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:57-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 68,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:08-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 83,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:11-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:32-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:36-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:33-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 86,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-26T09:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T13:32-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "wait",
+    "t": "Passed every check. Goes live next"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-17T11:20-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-17T11:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-18T15:14-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-18T15:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-19T09:32-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 58,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-19T09:38-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-19T13:31-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 72,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-19T13:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T09:31-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 82,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T09:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T13:32-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 88,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:58-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 76,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:08-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:34-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 79,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T17:13-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:35-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 96,
+    "ok": true
+   },
+   {
+    "a": "wait",
+    "t": "Passed every check. Goes live next"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-06T23:36-05:00",
+    "w": "team"
+   },
+   {
+    "a": "team",
+    "at": "2026-12-06T23:37-05:00",
+    "w": "team"
+   },
+   {
+    "a": "team",
+    "at": "2026-12-07T09:08-05:00",
+    "w": "team"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-07T13:39-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-07T13:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-08T09:32-05:00",
+    "w": "other",
+    "m": "GPT",
+    "n": 93,
+    "ok": true
+   },
+   {
+    "a": "wait",
+    "t": "Waiting on a person's call"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-04T02:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-04T02:24-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-19T13:41-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-19T13:43-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T09:33-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 62,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T09:41-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T13:33-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 76,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T13:36-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:58-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 89,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:01-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:03-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 95,
+    "ok": true
+   },
+   {
+    "a": "team",
+    "at": "2026-12-25T16:10-05:00",
+    "w": "team"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T16:13-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T16:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T16:16-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "wait",
+    "t": "Passed every check. Goes live next"
+   }
+  ]
  ]
 }
