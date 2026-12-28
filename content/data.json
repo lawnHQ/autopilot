@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T05:50-05:00",
+ "generatedAt": "2026-12-28T06:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -39,12 +39,12 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-27T13:30:40.795724-05:00",
-    "t": "Move articles through their checks"
+    "at": "2026-12-28T06:11:04.971304-05:00",
+    "t": "Update the writing rules to match Google, OpenAI and Anthropic"
    },
    "next": {
-    "at": "2026-12-28T06:10:00-05:00",
-    "t": "Update the writing rules to match Google, OpenAI and Anthropic"
+    "at": "2026-12-28T09:30:00-05:00",
+    "t": "Move articles through their checks"
    }
   },
   "publish": {
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-28T05:30:40.463945-05:00",
+    "at": "2026-12-28T06:30:40.667978-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -832,11 +832,6 @@
  ],
  "next": [
   {
-   "t": "Update the writing rules to match Google, OpenAI and Anthropic",
-   "s": "check",
-   "at": "2026-12-28T06:10:00-05:00"
-  },
-  {
    "t": "Look for new article topics",
    "s": "find",
    "at": "2026-12-28T09:00:00-05:00"
@@ -860,6 +855,11 @@
    "t": "Refresh older posts that are slipping",
    "s": "watch",
    "at": "2027-01-03T09:00:00-05:00"
+  },
+  {
+   "t": "Update the writing rules to match Google, OpenAI and Anthropic",
+   "s": "check",
+   "at": "2027-01-04T06:10:00-05:00"
   },
   {
    "t": "Measure what worked and undo what didn't",
