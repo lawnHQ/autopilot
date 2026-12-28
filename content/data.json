@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T17:50-05:00",
+ "generatedAt": "2026-12-28T18:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -11,7 +11,7 @@
   "articles": 19,
   "episodes": 17,
   "improvements": 28,
-  "fixes": 15,
+  "fixes": 16,
   "research": 8,
   "posts": 88,
   "improving": 1
@@ -69,11 +69,11 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-28T17:30:39.685055-05:00",
+    "at": "2026-12-28T18:30:39.958105-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
-    "at": "2026-12-28T18:15:00-05:00",
+    "at": "2026-12-29T10:15:00-05:00",
     "t": "Unstick anything that's stuck"
    }
   }
@@ -836,6 +836,10 @@
      "t": "Managing a Landscaping Business: A Weekly System for Moving From Operator to CEO",
      "u": "https://lawnandlandmarketing.com/resources/blog/managing-a-landscaping-business/",
      "j": 28
+    },
+    {
+     "k": "fix",
+     "t": "Got a stuck page moving again"
     }
    ]
   }
@@ -920,7 +924,7 @@
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
-   "at": "2026-12-28T18:15:00-05:00"
+   "at": "2026-12-29T10:15:00-05:00"
   }
  ],
  "crew": {
