@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T15:50-05:00",
+ "generatedAt": "2026-12-28T16:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -8,13 +8,13 @@
   "asks": []
  },
  "totals": {
-  "articles": 15,
+  "articles": 19,
   "episodes": 17,
-  "improvements": 24,
+  "improvements": 28,
   "fixes": 15,
   "research": 8,
-  "posts": 84,
-  "improving": 5
+  "posts": 88,
+  "improving": 1
  },
  "stops": {
   "find": {
@@ -49,8 +49,8 @@
   },
   "publish": {
    "last": {
-    "at": "2026-12-27T13:32:00-05:00",
-    "t": "Published Meta Ad Benchmarks for Lawn Care and Landscaping: What 1,874 Real Leads Cost in 2026"
+    "at": "2026-12-28T16:26:56-05:00",
+    "t": "Published Managing a Landscaping Business: A Weekly System for Moving From Operator to CEO"
    },
    "next": {
     "at": "2026-12-29T05:00:00-05:00",
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-28T15:30:40.401643-05:00",
+    "at": "2026-12-28T16:30:41.140862-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -86,7 +86,7 @@
      "k": "episode",
      "t": "What Mark Gilliland's Greenz Outdoor Services story teaches landscapers",
      "u": "https://lawnandlandmarketing.com/resources/blog/mark-gilliland-greenz-outdoor-services-mowing-to-hardscape/",
-     "j": 55
+     "j": 63
     }
    ]
   },
@@ -107,25 +107,25 @@
      "k": "improve",
      "t": "Rewrote the hardscape page around what contractors search for",
      "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
-     "j": 51
+     "j": 59
     },
     {
      "k": "episode",
      "t": "What Luke Bunting's Harpwell Gardens and Landscape story teaches landscapers",
      "u": "https://lawnandlandmarketing.com/resources/blog/luke-bunting-harpwell-gardens-landscape-customer-communication/",
-     "j": 52
+     "j": 60
     },
     {
      "k": "article",
      "t": "What Google's AI Overviews Actually Show for Landscaping Searches, and the Pattern That Earns a Citation",
      "u": "https://lawnandlandmarketing.com/resources/blog/ai-overviews-landscaping-searches/",
-     "j": 53
+     "j": 61
     },
     {
      "k": "article",
      "t": "Google Business Profile for Landscapers: The Setup That Actually Wins Map-Pack Calls",
      "u": "https://lawnandlandmarketing.com/resources/blog/google-business-profile-for-landscapers/",
-     "j": 54
+     "j": 62
     }
    ]
   },
@@ -136,7 +136,7 @@
      "k": "episode",
      "t": "What Melissa Langer's Landscape Architecture Practice Teaches About Building From a Plan",
      "u": "https://lawnandlandmarketing.com/resources/blog/melissa-langer-landscape-architecture-plan-before-you-build/",
-     "j": 50
+     "j": 58
     }
    ]
   },
@@ -174,25 +174,25 @@
      "k": "improve",
      "t": "Made the landscaping page answer what owners search for",
      "u": "https://lawnandlandmarketing.com/industries/landscaping/",
-     "j": 46
+     "j": 54
     },
     {
      "k": "improve",
      "t": "Linked new articles to our main trade pages",
      "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
-     "j": 47
+     "j": 55
     },
     {
      "k": "episode",
      "t": "What Johnny Kunen's Native NY Gardens Story Teaches About Winning Work Without Paid Ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/johnny-kunen-native-ny-gardens-urban-landscaping/",
-     "j": 48
+     "j": 56
     },
     {
      "k": "article",
      "t": "Landscaping Business Software: Jobber vs. Aspire vs. LMN vs. Service Autopilot vs. SingleOps",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-software/",
-     "j": 49
+     "j": 57
     }
    ]
   },
@@ -213,13 +213,13 @@
      "k": "improve",
      "t": "Refreshed the guide to choosing a green industry agency",
      "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
-     "j": 43
+     "j": 51
     },
     {
      "k": "article",
      "t": "How to Get Commercial Landscaping Contracts: Bids, HOAs, and the Proof Property Managers Check First",
      "u": "https://lawnandlandmarketing.com/resources/blog/how-to-get-commercial-landscaping-contracts/",
-     "j": 44
+     "j": 52
     }
    ]
   },
@@ -230,7 +230,7 @@
      "k": "episode",
      "t": "What Alex Barth's Troy's Tropics Story Teaches About Growing a Landscape Division From a Nursery",
      "u": "https://lawnandlandmarketing.com/resources/blog/alex-barth-troys-tropics-nursery-to-landscaping/",
-     "j": 42
+     "j": 50
     }
    ]
   },
@@ -241,13 +241,13 @@
      "k": "article",
      "t": "Land Clearing Cost Per Acre: A Pricing Worksheet for Contractors, Not Just a National Average",
      "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-cost-per-acre/",
-     "j": 40
+     "j": 48
     },
     {
      "k": "improve",
      "t": "Linked the Johnny Kunen episode to our trade pages",
      "u": "https://lawnandlandmarketing.com/resources/blog/ai-search-optimization-for-landscapers/",
-     "j": 41
+     "j": 49
     }
    ]
   },
@@ -268,7 +268,7 @@
      "k": "episode",
      "t": "What Grant Beatt's GreenEdge Technologies and GreenTech Landscape Management Story Teaches About Maintenance-First Growth",
      "u": "https://lawnandlandmarketing.com/resources/blog/grant-beatt-greenedge-greentech-maintenance-before-design/",
-     "j": 37
+     "j": 45
     }
    ]
   },
@@ -279,7 +279,7 @@
      "k": "article",
      "t": "Landscaping Business Hiring: How to Build a Recruiting Ad Funnel That Fills Crews",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-business-hiring/",
-     "j": 35
+     "j": 43
     }
    ]
   },
@@ -290,7 +290,7 @@
      "k": "episode",
      "t": "What Matt Colwell's Bee Green Lawn Care Story Teaches About Hiring for Character and Earning Retention",
      "u": "https://lawnandlandmarketing.com/resources/blog/matt-colwell-bee-green-lawn-care-hiring-and-retention/",
-     "j": 34
+     "j": 42
     }
    ]
   },
@@ -301,13 +301,13 @@
      "k": "episode",
      "t": "What Levi Schroeder's Levi's Lawn Care Story Teaches About Growing Debt-Free",
      "u": "https://lawnandlandmarketing.com/resources/blog/levi-schroeder-levis-lawn-care-debt-free-growth/",
-     "j": 31
+     "j": 39
     },
     {
      "k": "article",
      "t": "Mowing Route Density: The Owner's Worksheet for Tighter, More Profitable Routes",
      "u": "https://lawnandlandmarketing.com/resources/blog/mowing-route-density/",
-     "j": 33
+     "j": 41
     }
    ]
   },
@@ -328,7 +328,7 @@
      "k": "episode",
      "t": "What Ryan Dittes's RD's Total Lawn Story Teaches About Building a Brand That Earns Its Own Reviews",
      "u": "https://lawnandlandmarketing.com/resources/blog/ryan-dittes-rds-total-lawn-review-engine/",
-     "j": 30
+     "j": 38
     }
    ]
   },
@@ -339,7 +339,7 @@
      "k": "article",
      "t": "Is a Landscaping Business Profitable? The Real Margin Numbers, by Service Line",
      "u": "https://lawnandlandmarketing.com/resources/blog/is-a-landscaping-business-profitable/",
-     "j": 29
+     "j": 37
     }
    ]
   },
@@ -350,7 +350,7 @@
      "k": "episode",
      "t": "What Ken Murray's Murray's Lawn Care Story Teaches About Winning Leads With Content, Not Ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/ken-murray-murrays-lawn-care-organic-content-pricing/",
-     "j": 28
+     "j": 36
     }
    ]
   },
@@ -361,7 +361,7 @@
      "k": "episode",
      "t": "What John and Julia Brown's Lawn and Land Services Story Teaches About Starting Over",
      "u": "https://lawnandlandmarketing.com/resources/blog/john-julia-brown-lawn-and-land-services-starting-over-in-florida/",
-     "j": 27
+     "j": 35
     }
    ]
   },
@@ -382,7 +382,7 @@
      "k": "episode",
      "t": "What Chad Sutter's Sutter Lawns Story Teaches About Staying Lean to Outlast the Competition",
      "u": "https://lawnandlandmarketing.com/resources/blog/chad-sutter-sutter-lawns-conservative-growth/",
-     "j": 26
+     "j": 34
     }
    ]
   },
@@ -393,7 +393,7 @@
      "k": "article",
      "t": "Mulch Advertising: How to Time It, Write It, and Follow Up Before Leads Go Cold",
      "u": "https://lawnandlandmarketing.com/resources/blog/mulch-advertising/",
-     "j": 25
+     "j": 33
     }
    ]
   },
@@ -404,7 +404,7 @@
      "k": "episode",
      "t": "What Brandon Olson's Olson Outdoors Story Teaches About Diversifying Without Losing the Core Business",
      "u": "https://lawnandlandmarketing.com/resources/blog/brandon-olson-olson-outdoors-diversifying-beyond-mowing/",
-     "j": 24
+     "j": 32
     },
     {
      "k": "fix",
@@ -433,37 +433,37 @@
      "k": "episode",
      "t": "What Brian Taylor's Countryside Lawn Care Story Teaches About Reliability Over Flash",
      "u": "https://lawnandlandmarketing.com/resources/blog/brian-taylor-countryside-lawn-care-reliability-over-flash/",
-     "j": 23
+     "j": 31
     },
     {
      "k": "improve",
      "t": "Answer landscaping and lawn care buyer questions",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/",
-     "j": 32
+     "j": 40
     },
     {
      "k": "improve",
      "t": "Made the agency guide match what owners search for",
      "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
-     "j": 36
+     "j": 44
     },
     {
      "k": "episode",
      "t": "What Cameron Gaskin-Aukett's From The Ground Up Landscape Design Story Teaches About Moving From Mowing to Design-Build",
      "u": "https://lawnandlandmarketing.com/resources/blog/cameron-gaskin-aukett-from-the-ground-up-landscaping-design-build/",
-     "j": 38
+     "j": 46
     },
     {
      "k": "improve",
      "t": "Answer priority buyer questions for landscaping and hardscape",
      "u": "https://lawnandlandmarketing.com/industries/landscaping/",
-     "j": 39
+     "j": 47
     },
     {
      "k": "episode",
      "t": "What Couri Leuschner's Botanical Solutions Story Teaches About Staying in Your Lane",
      "u": "https://lawnandlandmarketing.com/resources/blog/couri-leuschner-botanical-solutions-plant-health-care/",
-     "j": 45
+     "j": 53
     }
    ]
   },
@@ -493,7 +493,7 @@
      "k": "episode",
      "t": "What Scott's Greener Grass Story Teaches About Building an Organic Lawn Care Business",
      "u": "https://lawnandlandmarketing.com/resources/blog/scott-greener-grass-organic-lawn-care/",
-     "j": 22
+     "j": 30
     }
    ]
   },
@@ -514,13 +514,13 @@
      "k": "improve",
      "t": "Make the land clearing guide answer lead-screening questions",
      "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/",
-     "j": 20
+     "j": 27
     },
     {
      "k": "article",
      "t": "How to Bid Landscaping Jobs: A Worksheet for Scope, Capacity, and Trust, Not Just Price",
      "u": "https://lawnandlandmarketing.com/resources/blog/how-to-bid-landscaping-jobs/",
-     "j": 21
+     "j": 29
     },
     {
      "k": "fix",
@@ -540,7 +540,7 @@
      "k": "improve",
      "t": "Help landscaping owners compare marketing partners",
      "u": "https://lawnandlandmarketing.com/industries/landscaping/",
-     "j": 18
+     "j": 25
     },
     {
      "k": "google",
@@ -561,19 +561,19 @@
      "k": "improve",
      "t": "Added more ways into the landscaping marketing guide",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-marketing-company/",
-     "j": 15
+     "j": 22
     },
     {
      "k": "article",
      "t": "Landscape Design Marketing: The Channel Order That Wins Five-Figure Projects",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
-     "j": 16
+     "j": 23
     },
     {
      "k": "improve",
      "t": "Help hardscape owners choose the next marketing channel",
      "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
-     "j": 17
+     "j": 24
     },
     {
      "k": "fix",
@@ -606,25 +606,25 @@
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 3",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
-     "j": 7
+     "j": 14
     },
     {
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 2",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/",
-     "j": 8
+     "j": 15
     },
     {
      "k": "improve",
      "t": "Cleaned up outside links on older articles, part 1",
      "u": "https://lawnandlandmarketing.com/resources/blog/hardscape-design-software/",
-     "j": 9
+     "j": 16
     },
     {
      "k": "article",
      "t": "Landscaping Estimating Software: The Tools That Change How You Bid",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-estimating-software/",
-     "j": 13
+     "j": 20
     }
    ]
   },
@@ -640,25 +640,25 @@
      "k": "improve",
      "t": "Help green-industry owners evaluate marketing agencies",
      "u": "https://lawnandlandmarketing.com/resources/blog/green-industry-marketing-agency/",
-     "j": 10
+     "j": 17
     },
     {
      "k": "improve",
      "t": "Explained hardscaping SEO more clearly and added helpful links",
      "u": "https://lawnandlandmarketing.com/marketing-services/outdoor-living-seo/",
-     "j": 11
+     "j": 18
     },
     {
      "k": "improve",
      "t": "Helped landscapers decide who to reach before choosing where to advertise",
      "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
-     "j": 12
+     "j": 19
     },
     {
      "k": "improve",
      "t": "Clarify lawn care advertising choices and link the answer",
      "u": "https://lawnandlandmarketing.com/industries/lawn-care/",
-     "j": 14
+     "j": 21
     },
     {
      "k": "google",
@@ -696,7 +696,7 @@
      "k": "improve",
      "t": "Help land clearing owners choose between Google and Facebook ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/land-clearing-marketing/",
-     "j": 6
+     "j": 13
     }
    ]
   },
@@ -707,25 +707,25 @@
      "k": "improve",
      "t": "Show landscapers which service page to fix first",
      "u": "https://lawnandlandmarketing.com/marketing-services/landscaping-seo/",
-     "j": 2
+     "j": 8
     },
     {
      "k": "improve",
      "t": "Showed design-build owners what to put on the page their ad links to",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscape-design-marketing/",
-     "j": 3
+     "j": 9
     },
     {
      "k": "article",
      "t": "Landscaping Scheduling Software: The Routing, Rain-Delay, and Follow-Up Features That Actually Matter",
      "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-scheduling-software/",
-     "j": 4
+     "j": 11
     },
     {
      "k": "article",
      "t": "Commercial Landscaping Marketing: The System That Gets You In Front of Property Managers and HOA Boards",
      "u": "https://lawnandlandmarketing.com/resources/blog/commercial-landscaping-marketing/",
-     "j": 5
+     "j": 12
     }
    ]
   },
@@ -751,13 +751,13 @@
      "k": "improve",
      "t": "Show landscapers how to get more jobs without ads",
      "u": "https://lawnandlandmarketing.com/resources/blog/the-ultimate-guide-to-online-landscape-marketing/",
-     "j": 0
+     "j": 5
     },
     {
      "k": "improve",
      "t": "Show hardscape owners how to judge marketing results",
      "u": "https://lawnandlandmarketing.com/industries/outdoor-living/",
-     "j": 1
+     "j": 7
     }
    ]
   },
@@ -767,7 +767,7 @@
     {
      "k": "fix",
      "t": "Repaired one of its own scripts, with a test and a second opinion",
-     "j": 56
+     "j": 64
     }
    ]
   },
@@ -778,45 +778,69 @@
      "k": "article",
      "t": "Meta Ad Benchmarks for Lawn Care and Landscaping: What 1,874 Real Leads Cost in 2026",
      "u": "https://lawnandlandmarketing.com/resources/blog/lawn-care-landscaping-meta-ad-benchmarks/",
-     "j": 19
+     "j": 26
     },
     {
      "k": "fix",
      "t": "Got a stuck page moving again"
     }
    ]
+  },
+  {
+   "d": "2026-12-28",
+   "ev": [
+    {
+     "k": "improve",
+     "t": "Show landscapers how to separate design-build and maintenance leads",
+     "u": "https://lawnandlandmarketing.com/industries/landscaping/",
+     "j": 0
+    },
+    {
+     "k": "improve",
+     "t": "Show what landscaping SEO changed for Rock Solid",
+     "u": "https://lawnandlandmarketing.com/marketing-services/landscaping-seo/",
+     "j": 1
+    },
+    {
+     "k": "improve",
+     "t": "Give landscapers a Google Ads setup checklist",
+     "u": "https://lawnandlandmarketing.com/resources/blog/google-ads-for-landscapers/",
+     "j": 2
+    },
+    {
+     "k": "article",
+     "t": "How to Price Landscaping Jobs: A Worksheet Built on Your Real Costs, Not a Guess",
+     "u": "https://lawnandlandmarketing.com/resources/blog/how-to-price-landscaping-jobs/",
+     "j": 3
+    },
+    {
+     "k": "improve",
+     "t": "Help landscapers compare agency proposals",
+     "u": "https://lawnandlandmarketing.com/resources/blog/best-green-industry-marketing-agencies/",
+     "j": 4
+    },
+    {
+     "k": "article",
+     "t": "Buying a Landscaping Business: How to Make Sure the Marketing Survives Closing",
+     "u": "https://lawnandlandmarketing.com/resources/blog/buying-a-landscaping-business/",
+     "j": 6
+    },
+    {
+     "k": "article",
+     "t": "Landscaping Billing Software: The Comparison Built Around How You Actually Get Paid",
+     "u": "https://lawnandlandmarketing.com/resources/blog/landscaping-billing-software/",
+     "j": 10
+    },
+    {
+     "k": "article",
+     "t": "Managing a Landscaping Business: A Weekly System for Moving From Operator to CEO",
+     "u": "https://lawnandlandmarketing.com/resources/blog/managing-a-landscaping-business/",
+     "j": 28
+    }
+   ]
   }
  ],
- "growing": [
-  {
-   "t": "Managing a Landscaping Business: The Weekly System That Turns an Operator Into a CEO",
-   "s": 4,
-   "note": "Passed every check. Goes live next",
-   "d": "2026-12-04",
-   "j": 60
-  },
-  {
-   "t": "Landscaping Billing Software: The Comparison Built Around How You Actually Get Paid",
-   "s": 4,
-   "note": "Passed every check. Goes live next",
-   "d": "2026-12-17",
-   "j": 59
-  },
-  {
-   "t": "Buying a Landscaping Business: How to Make Sure the Marketing Survives Closing",
-   "s": 4,
-   "note": "Passed every check. Goes live next",
-   "d": "2026-12-22",
-   "j": 58
-  },
-  {
-   "t": "How to Price Landscaping Jobs: A Worksheet Built on Your Real Costs, Not a Guess",
-   "s": 4,
-   "note": "Passed every check. Goes live next",
-   "d": "2026-12-24",
-   "j": 57
-  }
- ],
+ "growing": [],
  "topics": [
   "Green industry marketing automation",
   "Hardscape leads",
@@ -977,6 +1001,173 @@
   [
    {
     "a": "change",
+    "at": "2026-12-27T07:40-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-27T07:42-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:25-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-26T07:43-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-26T07:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:25-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-25T07:40-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-25T07:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:25-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-24T12:10-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-24T12:14-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-24T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-24T13:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:56-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 64,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:05-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:07-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 82,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 89,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 88,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-26T09:33-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T13:31-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:25-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
+    "at": "2026-12-24T07:41-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "check",
+    "at": "2026-12-24T07:44-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:26-05:00"
+   }
+  ],
+  [
+   {
+    "a": "change",
     "at": "2026-12-23T07:43-05:00",
     "w": "sol",
     "m": "GPT Sol 6.2"
@@ -990,6 +1181,101 @@
    {
     "a": "live",
     "at": "2026-12-24T11:53-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-22T12:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-22T12:35-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-22T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-22T13:39-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:57-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 68,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:04-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:08-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 83,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:11-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:32-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:36-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:33-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 86,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-26T09:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T13:32-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:26-05:00"
    }
   ],
   [
@@ -1044,6 +1330,135 @@
    {
     "a": "live",
     "at": "2026-12-21T15:07-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-17T11:20-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-17T11:29-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-18T15:14-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-18T15:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-19T09:32-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 58,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-19T09:38-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-19T13:31-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 72,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-19T13:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T09:31-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 82,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T09:37-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T13:32-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 88,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T13:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:58-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 76,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:08-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T13:34-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 79,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T13:40-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T17:13-05:00",
+    "w": "sol",
+    "m": "GPT Sol 6.2"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-26T09:35-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 96,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:26-05:00"
    }
   ],
   [
@@ -1636,6 +2051,114 @@
    {
     "a": "live",
     "at": "2026-12-07T19:24-05:00"
+   }
+  ],
+  [
+   {
+    "a": "write",
+    "at": "2026-12-04T02:16-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "facts",
+    "at": "2026-12-04T02:24-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "photo",
+    "at": "2026-12-19T13:41-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2026-12-19T13:43-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T09:33-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 62,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T09:41-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-20T13:33-05:00",
+    "w": "neon",
+    "m": "Gemini",
+    "n": 76,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-20T13:36-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T10:58-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 89,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T11:01-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T11:03-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 95,
+    "ok": true
+   },
+   {
+    "a": "team",
+    "at": "2026-12-25T16:10-05:00",
+    "w": "team"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T16:13-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 84,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2026-12-25T16:15-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
+    "a": "judge",
+    "at": "2026-12-25T16:16-05:00",
+    "w": "astra",
+    "m": "GPT Astra 6.3",
+    "n": 94,
+    "ok": true
+   },
+   {
+    "a": "live",
+    "at": "2026-12-28T16:26-05:00"
    }
   ],
   [
@@ -2385,433 +2908,6 @@
    {
     "a": "fixed",
     "at": "2026-12-25T22:39-05:00"
-   }
-  ],
-  [
-   {
-    "a": "write",
-    "at": "2026-12-24T12:10-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "facts",
-    "at": "2026-12-24T12:14-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "photo",
-    "at": "2026-12-24T13:37-05:00",
-    "w": "image",
-    "m": "ChatGPT Images"
-   },
-   {
-    "a": "look",
-    "at": "2026-12-24T13:39-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet",
-    "ok": true
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T10:56-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 64,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:05-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T11:07-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 82,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:15-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T13:31-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 89,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T13:34-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-26T09:31-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 88,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-26T09:33-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-26T13:31-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 94,
-    "ok": true
-   },
-   {
-    "a": "wait",
-    "t": "Passed every check. Goes live next"
-   }
-  ],
-  [
-   {
-    "a": "write",
-    "at": "2026-12-22T12:29-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "facts",
-    "at": "2026-12-22T12:35-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "photo",
-    "at": "2026-12-22T13:37-05:00",
-    "w": "image",
-    "m": "ChatGPT Images"
-   },
-   {
-    "a": "look",
-    "at": "2026-12-22T13:39-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet",
-    "ok": true
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T10:57-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 68,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:04-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T11:08-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 83,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:11-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T13:32-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 84,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T13:36-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-26T09:33-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 86,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-26T09:34-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-26T13:32-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 94,
-    "ok": true
-   },
-   {
-    "a": "wait",
-    "t": "Passed every check. Goes live next"
-   }
-  ],
-  [
-   {
-    "a": "write",
-    "at": "2026-12-17T11:20-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "facts",
-    "at": "2026-12-17T11:29-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "photo",
-    "at": "2026-12-18T15:14-05:00",
-    "w": "image",
-    "m": "ChatGPT Images"
-   },
-   {
-    "a": "look",
-    "at": "2026-12-18T15:16-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet",
-    "ok": true
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-19T09:32-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 58,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-19T09:38-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-19T13:31-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 72,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-19T13:37-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-20T09:31-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 82,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-20T09:37-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-20T13:32-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 88,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-20T13:34-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T10:58-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 76,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:08-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T13:34-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 79,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T13:40-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T17:13-05:00",
-    "w": "sol",
-    "m": "GPT Sol 6.2"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-26T09:35-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 96,
-    "ok": true
-   },
-   {
-    "a": "wait",
-    "t": "Passed every check. Goes live next"
-   }
-  ],
-  [
-   {
-    "a": "write",
-    "at": "2026-12-04T02:16-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "facts",
-    "at": "2026-12-04T02:24-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "photo",
-    "at": "2026-12-19T13:41-05:00",
-    "w": "image",
-    "m": "ChatGPT Images"
-   },
-   {
-    "a": "look",
-    "at": "2026-12-19T13:43-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet",
-    "ok": true
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-20T09:33-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 62,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-20T09:41-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-20T13:33-05:00",
-    "w": "neon",
-    "m": "Gemini",
-    "n": 76,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-20T13:36-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T10:58-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 89,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T11:01-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T11:03-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 95,
-    "ok": true
-   },
-   {
-    "a": "team",
-    "at": "2026-12-25T16:10-05:00",
-    "w": "team"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T16:13-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 84,
-    "ok": false
-   },
-   {
-    "a": "rewrite",
-    "at": "2026-12-25T16:15-05:00",
-    "w": "sonnet",
-    "m": "Claude Sonnet"
-   },
-   {
-    "a": "judge",
-    "at": "2026-12-25T16:16-05:00",
-    "w": "astra",
-    "m": "GPT Astra 6.3",
-    "n": 94,
-    "ok": true
-   },
-   {
-    "a": "wait",
-    "t": "Passed every check. Goes live next"
    }
   ]
  ]
