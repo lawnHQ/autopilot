@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T08:50-05:00",
+ "generatedAt": "2026-12-28T09:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -19,11 +19,11 @@
  "stops": {
   "find": {
    "last": {
-    "at": "2026-12-23T10:23:09.352619-05:00",
-    "t": "Look for new article topics, backup run"
+    "at": "2026-12-28T09:13:16.185659-05:00",
+    "t": "Look for new article topics"
    },
    "next": {
-    "at": "2026-12-28T09:00:00-05:00",
+    "at": "2026-12-30T09:00:00-05:00",
     "t": "Look for new article topics"
    }
   },
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-28T06:11:04.971304-05:00",
-    "t": "Update the writing rules to match Google, OpenAI and Anthropic"
+    "at": "2026-12-28T09:31:10.887456-05:00",
+    "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-28T09:30:00-05:00",
+    "at": "2026-12-28T13:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-28T08:01:29.972498-05:00",
+    "at": "2026-12-28T09:01:24.248753-05:00",
     "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2026-12-28T09:00:00-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-29T07:00:00-05:00",
+    "t": "Walk the site for broken pages and links"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-28T08:30:35.586388-05:00",
+    "at": "2026-12-28T09:30:52.322720-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -832,11 +832,6 @@
  ],
  "next": [
   {
-   "t": "Look for new article topics",
-   "s": "find",
-   "at": "2026-12-28T09:00:00-05:00"
-  },
-  {
    "t": "Publish what passed, write the next article",
    "s": "write",
    "at": "2026-12-29T05:00:00-05:00"
@@ -850,6 +845,11 @@
    "t": "Publish what passed, build the next podcast page",
    "s": "write",
    "at": "2026-12-30T04:00:00-05:00"
+  },
+  {
+   "t": "Look for new article topics",
+   "s": "find",
+   "at": "2026-12-30T09:00:00-05:00"
   },
   {
    "t": "Refresh older posts that are slipping",
@@ -886,17 +886,17 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2026-12-28T09:00:00-05:00"
-  },
-  {
-   "t": "Move articles through their checks",
-   "s": "check",
-   "at": "2026-12-28T09:30:00-05:00"
+   "at": "2026-12-29T08:00:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
    "at": "2026-12-28T10:15:00-05:00"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check",
+   "at": "2026-12-28T13:30:00-05:00"
   }
  ],
  "crew": {
