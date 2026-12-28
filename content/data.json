@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T03:51-05:00",
+ "generatedAt": "2026-12-28T04:51-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -29,8 +29,8 @@
   },
   "write": {
    "next": {
-    "at": "2026-12-28T04:00:00-05:00",
-    "t": "Publish what passed, build the next podcast page"
+    "at": "2026-12-29T05:00:00-05:00",
+    "t": "Publish what passed, write the next article"
    },
    "last": {
     "at": "2026-12-24T12:15:14-05:00",
@@ -53,7 +53,7 @@
     "t": "Published Meta Ad Benchmarks for Lawn Care and Landscaping: What 1,874 Real Leads Cost in 2026"
    },
    "next": {
-    "at": "2026-12-28T04:00:00-05:00",
+    "at": "2026-12-29T05:00:00-05:00",
     "t": "Publish what passed its checks"
    }
   },
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-28T03:31:09.888341-05:00",
+    "at": "2026-12-28T04:31:03.139202-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -832,11 +832,6 @@
  ],
  "next": [
   {
-   "t": "Publish what passed, build the next podcast page",
-   "s": "write",
-   "at": "2026-12-28T04:00:00-05:00"
-  },
-  {
    "t": "Update the writing rules to match Google, OpenAI and Anthropic",
    "s": "check",
    "at": "2026-12-28T06:10:00-05:00"
@@ -855,6 +850,11 @@
    "t": "Share the newest page on Google",
    "s": "publish",
    "at": "2026-12-29T11:30:00-05:00"
+  },
+  {
+   "t": "Publish what passed, build the next podcast page",
+   "s": "write",
+   "at": "2026-12-30T04:00:00-05:00"
   },
   {
    "t": "Refresh older posts that are slipping",
