@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T12:50-05:00",
+ "generatedAt": "2026-12-29T13:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-29T09:31:16.016157-05:00",
+    "at": "2026-12-29T13:37:56.975736-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-29T13:30:00-05:00",
+    "at": "2026-12-30T09:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-29T12:30:18.584475-05:00",
+    "at": "2026-12-29T13:30:23.301602-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -871,8 +871,8 @@
  "growing": [
   {
    "t": "How to Sell a Landscaping Business: The Marketing Assets a Buyer Is Really Paying For",
-   "s": 1,
-   "note": "Written. Getting its photo",
+   "s": 2,
+   "note": "In its quality check",
    "d": "2026-12-29",
    "j": 66
   }
@@ -956,7 +956,7 @@
   {
    "t": "Move articles through their checks",
    "s": "check",
-   "at": "2026-12-29T13:30:00-05:00"
+   "at": "2026-12-30T09:30:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
@@ -2983,8 +2983,14 @@
     "m": "Claude Sonnet"
    },
    {
+    "a": "photo",
+    "at": "2026-12-29T13:37-05:00",
+    "w": "image",
+    "m": "ChatGPT Images"
+   },
+   {
     "a": "wait",
-    "t": "Written. Getting its photo"
+    "t": "In its quality check"
    }
   ]
  ]
