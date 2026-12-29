@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T08:50-05:00",
+ "generatedAt": "2026-12-29T09:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-28T13:30:53.798856-05:00",
+    "at": "2026-12-29T09:31:16.016157-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-29T09:30:00-05:00",
+    "at": "2026-12-29T13:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-29T08:01:34.997753-05:00",
+    "at": "2026-12-29T09:01:29.337071-05:00",
     "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2026-12-29T09:00:00-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-30T07:00:00-05:00",
+    "t": "Walk the site for broken pages and links"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-29T08:30:43.505100-05:00",
+    "at": "2026-12-29T09:30:43.839627-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -913,17 +913,17 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2026-12-29T09:00:00-05:00"
-  },
-  {
-   "t": "Move articles through their checks",
-   "s": "check",
-   "at": "2026-12-29T09:30:00-05:00"
+   "at": "2026-12-30T08:00:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
    "at": "2026-12-29T10:15:00-05:00"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check",
+   "at": "2026-12-29T13:30:00-05:00"
   }
  ],
  "crew": {
