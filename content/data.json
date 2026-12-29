@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T06:50-05:00",
+ "generatedAt": "2026-12-29T07:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -14,7 +14,7 @@
   "fixes": 16,
   "research": 8,
   "posts": 88,
-  "improving": 1
+  "improving": 2
  },
  "stops": {
   "find": {
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-28T09:01:24.248753-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-29T07:41:48.944057-05:00",
+    "t": "Check Google rankings and competitors"
    },
    "next": {
-    "at": "2026-12-29T07:00:00-05:00",
-    "t": "Walk the site for broken pages and links"
+    "at": "2026-12-29T08:00:00-05:00",
+    "t": "Check Google search traffic"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-29T06:30:41.975866-05:00",
+    "at": "2026-12-29T07:30:41.301264-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -903,12 +903,12 @@
   {
    "t": "Walk the site for broken pages and links",
    "s": "watch",
-   "at": "2026-12-29T07:00:00-05:00"
+   "at": "2026-12-30T07:00:00-05:00"
   },
   {
    "t": "Check Google rankings and competitors",
    "s": "watch",
-   "at": "2026-12-29T07:30:00-05:00"
+   "at": "2026-12-30T07:30:00-05:00"
   },
   {
    "t": "Check Google search traffic",
