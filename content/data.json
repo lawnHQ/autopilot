@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-29T07:50-05:00",
+ "generatedAt": "2026-12-29T08:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "ok",
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-29T07:41:48.944057-05:00",
-    "t": "Check Google rankings and competitors"
+    "at": "2026-12-29T08:01:34.997753-05:00",
+    "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2026-12-29T08:00:00-05:00",
+    "at": "2026-12-29T09:00:00-05:00",
     "t": "Check Google search traffic"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-29T07:30:41.301264-05:00",
+    "at": "2026-12-29T08:30:43.505100-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -913,7 +913,7 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2026-12-29T08:00:00-05:00"
+   "at": "2026-12-29T09:00:00-05:00"
   },
   {
    "t": "Move articles through their checks",
