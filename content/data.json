@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T06:50-05:00",
+ "generatedAt": "2026-12-30T07:50-05:00",
  "since": "2026-10-22",
  "status": {
-  "s": "ok",
-  "t": "Everything is running.",
+  "s": "fixing",
+  "t": "Mercury is working on 1 snag.",
   "asks": []
  },
  "totals": {
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-29T09:01:29.337071-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-30T07:37:07.330341-05:00",
+    "t": "Check Google rankings and competitors"
    },
    "next": {
-    "at": "2026-12-30T07:00:00-05:00",
-    "t": "Walk the site for broken pages and links"
+    "at": "2026-12-30T08:00:00-05:00",
+    "t": "Check Google search traffic"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-30T06:30:21.439267-05:00",
+    "at": "2026-12-30T07:30:21.838538-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -941,12 +941,12 @@
   {
    "t": "Walk the site for broken pages and links",
    "s": "watch",
-   "at": "2026-12-30T07:00:00-05:00"
+   "at": "2026-12-31T07:00:00-05:00"
   },
   {
    "t": "Check Google rankings and competitors",
    "s": "watch",
-   "at": "2026-12-30T07:30:00-05:00"
+   "at": "2026-12-31T07:30:00-05:00"
   },
   {
    "t": "Check Google search traffic",
