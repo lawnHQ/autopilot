@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T17:50-05:00",
+ "generatedAt": "2026-12-30T18:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -69,11 +69,11 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-30T17:30:10.754962-05:00",
+    "at": "2026-12-30T18:30:11.001148-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
-    "at": "2026-12-30T18:15:00-05:00",
+    "at": "2026-12-31T10:15:00-05:00",
     "t": "Unstick anything that's stuck"
    }
   }
@@ -970,7 +970,7 @@
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
-   "at": "2026-12-30T18:15:00-05:00"
+   "at": "2026-12-31T10:15:00-05:00"
   }
  ],
  "crew": {
