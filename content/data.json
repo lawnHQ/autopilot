@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T09:50-05:00",
+ "generatedAt": "2026-12-30T10:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -19,8 +19,8 @@
  "stops": {
   "find": {
    "last": {
-    "at": "2026-12-30T09:12:00.151462-05:00",
-    "t": "Look for new article topics"
+    "at": "2026-12-30T10:15:09.467262-05:00",
+    "t": "Look for new article topics, backup run"
    },
    "next": {
     "at": "2027-01-04T09:00:00-05:00",
@@ -69,11 +69,11 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-30T09:30:11.061010-05:00",
+    "at": "2026-12-30T10:30:11.692960-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
-    "at": "2026-12-30T10:15:00-05:00",
+    "at": "2026-12-30T14:15:00-05:00",
     "t": "Unstick anything that's stuck"
    }
   }
@@ -963,14 +963,14 @@
    "at": "2026-12-31T08:00:00-05:00"
   },
   {
-   "t": "Unstick anything that's stuck",
-   "s": "fix",
-   "at": "2026-12-30T10:15:00-05:00"
-  },
-  {
    "t": "Move articles through their checks",
    "s": "check",
    "at": "2026-12-30T13:30:00-05:00"
+  },
+  {
+   "t": "Unstick anything that's stuck",
+   "s": "fix",
+   "at": "2026-12-30T14:15:00-05:00"
   }
  ],
  "crew": {
