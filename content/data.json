@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T08:50-05:00",
+ "generatedAt": "2026-12-30T09:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -11,7 +11,7 @@
   "articles": 19,
   "episodes": 17,
   "improvements": 29,
-  "fixes": 16,
+  "fixes": 17,
   "research": 10,
   "posts": 88,
   "improving": 1
@@ -19,11 +19,11 @@
  "stops": {
   "find": {
    "last": {
-    "at": "2026-12-28T10:15:51.867253-05:00",
-    "t": "Look for new article topics, backup run"
+    "at": "2026-12-30T09:12:00.151462-05:00",
+    "t": "Look for new article topics"
    },
    "next": {
-    "at": "2026-12-30T09:00:00-05:00",
+    "at": "2027-01-04T09:00:00-05:00",
     "t": "Look for new article topics"
    }
   },
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-29T13:37:56.975736-05:00",
+    "at": "2026-12-30T09:30:19.831022-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-30T09:30:00-05:00",
+    "at": "2026-12-30T13:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-30T08:01:00.192652-05:00",
+    "at": "2026-12-30T09:00:58.182387-05:00",
     "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2026-12-30T09:00:00-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-31T07:00:00-05:00",
+    "t": "Walk the site for broken pages and links"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-30T08:30:11.081649-05:00",
+    "at": "2026-12-30T09:30:11.061010-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -866,6 +866,15 @@
      "u": "https://lawnandlandmarketing.com/resources/blog/managing-a-landscaping-business/"
     }
    ]
+  },
+  {
+   "d": "2026-12-30",
+   "ev": [
+    {
+     "k": "fix",
+     "t": "Restarted a step that had stalled"
+    }
+   ]
   }
  ],
  "growing": [
@@ -897,11 +906,6 @@
  ],
  "next": [
   {
-   "t": "Look for new article topics",
-   "s": "find",
-   "at": "2026-12-30T09:00:00-05:00"
-  },
-  {
    "t": "Publish what passed, write the next article",
    "s": "write",
    "at": "2026-12-31T05:00:00-05:00"
@@ -920,6 +924,11 @@
    "t": "Update the writing rules to match Google, OpenAI and Anthropic",
    "s": "check",
    "at": "2027-01-04T06:10:00-05:00"
+  },
+  {
+   "t": "Look for new article topics",
+   "s": "find",
+   "at": "2027-01-04T09:00:00-05:00"
   },
   {
    "t": "Measure what worked and undo what didn't",
@@ -951,17 +960,17 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2026-12-30T09:00:00-05:00"
-  },
-  {
-   "t": "Move articles through their checks",
-   "s": "check",
-   "at": "2026-12-30T09:30:00-05:00"
+   "at": "2026-12-31T08:00:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
    "at": "2026-12-30T10:15:00-05:00"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check",
+   "at": "2026-12-30T13:30:00-05:00"
   }
  ],
  "crew": {
