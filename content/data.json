@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T12:50-05:00",
+ "generatedAt": "2026-12-31T13:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
-  "t": "Mercury is working on 2 snags.",
+  "t": "Mercury is working on 3 snags.",
   "asks": []
  },
  "totals": {
   "articles": 19,
   "episodes": 17,
   "improvements": 29,
-  "fixes": 17,
+  "fixes": 18,
   "research": 10,
   "posts": 88,
   "improving": 2
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-31T09:31:00.366613-05:00",
+    "at": "2026-12-31T13:31:01.396961-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2026-12-31T13:30:00-05:00",
+    "at": "2027-01-01T09:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-31T12:30:52.855419-05:00",
+    "at": "2026-12-31T13:30:52.774411-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -874,6 +874,15 @@
      "t": "Restarted a step that had stalled (3 times)"
     }
    ]
+  },
+  {
+   "d": "2026-12-31",
+   "ev": [
+    {
+     "k": "fix",
+     "t": "Restarted a step that had stalled (2 times)"
+    }
+   ]
   }
  ],
  "growing": [
@@ -964,7 +973,7 @@
   {
    "t": "Move articles through their checks",
    "s": "check",
-   "at": "2026-12-31T13:30:00-05:00"
+   "at": "2027-01-01T09:30:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
