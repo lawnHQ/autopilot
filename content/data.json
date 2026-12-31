@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T07:50-05:00",
+ "generatedAt": "2026-12-31T08:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
-  "t": "Mercury is working on 2 snags.",
+  "t": "Mercury is working on 1 snag.",
   "asks": []
  },
  "totals": {
@@ -14,7 +14,7 @@
   "fixes": 17,
   "research": 10,
   "posts": 88,
-  "improving": 1
+  "improving": 2
  },
  "stops": {
   "find": {
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-31T07:01:12.147279-05:00",
-    "t": "Walk the site for broken pages and links"
+    "at": "2026-12-31T08:01:45.772410-05:00",
+    "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2026-12-31T08:00:00-05:00",
+    "at": "2026-12-31T09:00:00-05:00",
     "t": "Check Google search traffic"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-31T07:30:52.288261-05:00",
+    "at": "2026-12-31T08:30:52.570635-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -959,7 +959,7 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2026-12-31T08:00:00-05:00"
+   "at": "2026-12-31T09:00:00-05:00"
   },
   {
    "t": "Move articles through their checks",
