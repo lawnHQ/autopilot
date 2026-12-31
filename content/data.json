@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T06:50-05:00",
+ "generatedAt": "2026-12-31T07:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2026-12-30T09:00:58.182387-05:00",
-    "t": "Check Google search traffic"
+    "at": "2026-12-31T07:01:12.147279-05:00",
+    "t": "Walk the site for broken pages and links"
    },
    "next": {
-    "at": "2026-12-31T07:00:00-05:00",
-    "t": "Walk the site for broken pages and links"
+    "at": "2026-12-31T08:00:00-05:00",
+    "t": "Check Google search traffic"
    }
   },
   "fix": {
    "last": {
-    "at": "2026-12-31T06:30:52.355826-05:00",
+    "at": "2026-12-31T07:30:52.288261-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -949,12 +949,12 @@
   {
    "t": "Walk the site for broken pages and links",
    "s": "watch",
-   "at": "2026-12-31T07:00:00-05:00"
+   "at": "2027-01-01T07:00:00-05:00"
   },
   {
    "t": "Check Google rankings and competitors",
    "s": "watch",
-   "at": "2026-12-31T07:30:00-05:00"
+   "at": "2027-01-01T07:30:00-05:00"
   },
   {
    "t": "Check Google search traffic",
