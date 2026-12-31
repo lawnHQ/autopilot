@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T04:50-05:00",
+ "generatedAt": "2026-12-31T05:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -29,8 +29,8 @@
   },
   "write": {
    "next": {
-    "at": "2026-12-31T05:00:00-05:00",
-    "t": "Publish what passed, write the next article"
+    "at": "2027-01-01T04:00:00-05:00",
+    "t": "Publish what passed, build the next podcast page"
    },
    "last": {
     "at": "2026-12-29T12:42:46-05:00",
@@ -53,7 +53,7 @@
     "t": "Published Managing a Landscaping Business: A Weekly System for Moving From Operator to CEO"
    },
    "next": {
-    "at": "2026-12-31T05:00:00-05:00",
+    "at": "2027-01-01T04:00:00-05:00",
     "t": "Publish what passed its checks"
    }
   },
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-31T04:30:52.452077-05:00",
+    "at": "2026-12-31T05:30:52.230468-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -905,11 +905,6 @@
  ],
  "next": [
   {
-   "t": "Publish what passed, write the next article",
-   "s": "write",
-   "at": "2026-12-31T05:00:00-05:00"
-  },
-  {
    "t": "Publish what passed, build the next podcast page",
    "s": "write",
    "at": "2027-01-01T04:00:00-05:00"
@@ -928,6 +923,11 @@
    "t": "Look for new article topics",
    "s": "find",
    "at": "2027-01-04T09:00:00-05:00"
+  },
+  {
+   "t": "Publish what passed, write the next article",
+   "s": "write",
+   "at": "2027-01-05T05:00:00-05:00"
   },
   {
    "t": "Measure what worked and undo what didn't",
