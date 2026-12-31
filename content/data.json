@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T22:50-05:00",
+ "generatedAt": "2026-12-30T23:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2026-12-30T22:30:11.259205-05:00",
+    "at": "2026-12-30T23:30:11.161464-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -471,8 +471,7 @@
    "ev": [
     {
      "k": "research",
-     "t": "Lined up new article topics",
-     "w": "GPT Luna 5.6"
+     "t": "Lined up new article topics"
     },
     {
      "k": "google",
