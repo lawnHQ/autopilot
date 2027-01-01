@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T08:50-05:00",
+ "generatedAt": "2027-01-01T09:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2026-12-31T13:31:01.396961-05:00",
+    "at": "2027-01-01T09:30:15.612687-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2027-01-01T09:30:00-05:00",
+    "at": "2027-01-01T13:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2027-01-01T08:00:58.326813-05:00",
+    "at": "2027-01-01T09:00:55.376633-05:00",
     "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2027-01-01T09:00:00-05:00",
-    "t": "Check Google search traffic"
+    "at": "2027-01-02T07:00:00-05:00",
+    "t": "Walk the site for broken pages and links"
    }
   },
   "fix": {
    "last": {
-    "at": "2027-01-01T08:30:07.551689-05:00",
+    "at": "2027-01-01T09:30:07.055378-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -968,17 +968,17 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2027-01-01T09:00:00-05:00"
-  },
-  {
-   "t": "Move articles through their checks",
-   "s": "check",
-   "at": "2027-01-01T09:30:00-05:00"
+   "at": "2027-01-02T08:00:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
    "at": "2027-01-01T10:15:00-05:00"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check",
+   "at": "2027-01-01T13:30:00-05:00"
   }
  ],
  "crew": {
@@ -3004,6 +3004,13 @@
     "at": "2026-12-29T13:37-05:00",
     "w": "image",
     "m": "ChatGPT Images"
+   },
+   {
+    "a": "look",
+    "at": "2027-01-01T09:31-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet",
+    "ok": true
    },
    {
     "a": "wait",
