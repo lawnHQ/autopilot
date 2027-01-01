@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T03:50-05:00",
+ "generatedAt": "2027-01-01T04:50-05:00",
  "since": "2026-10-22",
  "status": {
   "s": "fixing",
@@ -29,7 +29,7 @@
   },
   "write": {
    "next": {
-    "at": "2027-01-01T04:00:00-05:00",
+    "at": "2027-01-04T04:00:00-05:00",
     "t": "Publish what passed, build the next podcast page"
    },
    "last": {
@@ -53,7 +53,7 @@
     "t": "Published Managing a Landscaping Business: A Weekly System for Moving From Operator to CEO"
    },
    "next": {
-    "at": "2027-01-01T04:00:00-05:00",
+    "at": "2027-01-04T04:00:00-05:00",
     "t": "Publish what passed its checks"
    }
   },
@@ -69,7 +69,7 @@
   },
   "fix": {
    "last": {
-    "at": "2027-01-01T03:30:07.379971-05:00",
+    "at": "2027-01-01T04:30:06.975789-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -914,14 +914,14 @@
  ],
  "next": [
   {
-   "t": "Publish what passed, build the next podcast page",
-   "s": "write",
-   "at": "2027-01-01T04:00:00-05:00"
-  },
-  {
    "t": "Refresh older posts that are slipping",
    "s": "watch",
    "at": "2027-01-03T09:00:00-05:00"
+  },
+  {
+   "t": "Publish what passed, build the next podcast page",
+   "s": "write",
+   "at": "2027-01-04T04:00:00-05:00"
   },
   {
    "t": "Update the writing rules to match Google, OpenAI and Anthropic",
