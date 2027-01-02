@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T08:50-05:00",
+ "generatedAt": "2027-01-02T09:50-05:00",
  "since": "2026-10-22",
  "status": {
-  "s": "fixing",
-  "t": "Mercury is working on 3 snags.",
+  "s": "ok",
+  "t": "Everything is running.",
   "asks": []
  },
  "totals": {
@@ -39,11 +39,11 @@
   },
   "check": {
    "last": {
-    "at": "2027-01-01T13:30:18.859207-05:00",
+    "at": "2027-01-02T09:32:48.256196-05:00",
     "t": "Move articles through their checks"
    },
    "next": {
-    "at": "2027-01-02T09:30:00-05:00",
+    "at": "2027-01-02T13:30:00-05:00",
     "t": "Move articles through their checks"
    }
   },
@@ -59,17 +59,17 @@
   },
   "watch": {
    "last": {
-    "at": "2027-01-02T08:01:45.259405-05:00",
+    "at": "2027-01-02T09:01:42.383742-05:00",
     "t": "Check Google search traffic"
    },
    "next": {
-    "at": "2027-01-02T09:00:00-05:00",
-    "t": "Check Google search traffic"
+    "at": "2027-01-03T07:00:00-05:00",
+    "t": "Walk the site for broken pages and links"
    }
   },
   "fix": {
    "last": {
-    "at": "2027-01-02T08:30:56.448377-05:00",
+    "at": "2027-01-02T09:30:56.755900-05:00",
     "t": "Check that its repairs are holding"
    },
    "next": {
@@ -888,7 +888,7 @@
   {
    "t": "How to Sell a Landscaping Business: The Marketing Assets a Buyer Is Really Paying For",
    "s": 2,
-   "note": "In its quality check",
+   "note": "Being rewritten. Sent back 1 time so far",
    "d": "2026-12-29",
    "j": 66
   }
@@ -967,17 +967,17 @@
   {
    "t": "Check Google search traffic",
    "s": "watch",
-   "at": "2027-01-02T09:00:00-05:00"
-  },
-  {
-   "t": "Move articles through their checks",
-   "s": "check",
-   "at": "2027-01-02T09:30:00-05:00"
+   "at": "2027-01-03T08:00:00-05:00"
   },
   {
    "t": "Unstick anything that's stuck",
    "s": "fix",
    "at": "2027-01-02T10:15:00-05:00"
+  },
+  {
+   "t": "Move articles through their checks",
+   "s": "check",
+   "at": "2027-01-02T13:30:00-05:00"
   }
  ],
  "crew": {
@@ -3018,8 +3018,22 @@
     "m": "Claude Sonnet"
    },
    {
+    "a": "judge",
+    "at": "2027-01-02T09:32-05:00",
+    "w": "neon",
+    "m": "Gemini 4 Neon",
+    "n": 68,
+    "ok": false
+   },
+   {
+    "a": "rewrite",
+    "at": "2027-01-02T09:34-05:00",
+    "w": "sonnet",
+    "m": "Claude Sonnet"
+   },
+   {
     "a": "wait",
-    "t": "In its quality check"
+    "t": "Being rewritten. Sent back 1 time so far"
    }
   ]
  ]
